@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BINOVA SYSTEMS — Ideas into systems. Systems into impact.</title>
+  <meta name="description" content="BINOVA SYSTEMS transforme des besoins opérationnels réels en outils numériques simples, structurés et utiles : systèmes, automatisation, données, rapports et produits numériques." data-i18n-attr="content=meta_desc">
+  <meta name="theme-color" content="#172B35">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Icônes SVG inline (aucune bibliothèque externe) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.46 15.04L2 22l5.1-1.34A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.13 15.07l-.3-.18-3 .79.8-2.92-.2-.31A8.1 8.1 0 0 1 12.04 3.8Zm-3.2 3.9c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.34 5.2 4.55 2.57 1 3.1.8 3.65.75.56-.05 1.8-.74 2.05-1.45.25-.7.25-1.32.18-1.45-.08-.12-.28-.2-.58-.35-.3-.15-1.8-.89-2.07-.99-.28-.1-.48-.15-.68.15-.2.3-.78.99-.96 1.19-.18.2-.35.22-.65.07-.3-.15-1.28-.47-2.43-1.5-.9-.8-1.5-1.8-1.68-2.1-.18-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.65-.93-2.25-.24-.58-.49-.5-.68-.51h-.58Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6.2L20.5 7"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h3.2l1.5 4-2 1.3a11 11 0 0 0 5 5l1.3-2 4 1.5V17a2 2 0 0 1-2.2 2A15 15 0 0 1 3 6.2 2 2 0 0 1 5 4Z"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 11 13"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></g></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><path d="M12 14.5v2"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-sys" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3.5" width="7" height="6" rx="1.2"/><rect x="14" y="3.5" width="7" height="6" rx="1.2"/><rect x="8.5" y="14.5" width="7" height="6" rx="1.2"/><path d="M6.5 9.5v2.5h11V9.5"/><path d="M12 12v2.5"/></g></symbol>
+    <symbol id="i-auto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 0 0-13.7-5.6L4 8.5"/><path d="M4 4v4.5h4.5"/><path d="M4 12a8 8 0 0 0 13.7 5.6l2.3-2.1"/><path d="M20 20v-4.5h-4.5"/></g></symbol>
+    <symbol id="i-data" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v6.5c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V5.5"/><path d="M4.5 12v6.5c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8V12"/></g></symbol>
+    <symbol id="i-product" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M3 8.5h18"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m9.5 12.5-1.5 1.2 1.5 1.2"/><path d="m14.5 12.5 1.5 1.2-1.5 1.2"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu</a>
+
+<!-- ================= EN-TÊTE ================= -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#accueil" data-i18n-attr="aria-label=brand_home" aria-label="BINOVA SYSTEMS — accueil">
+      <span class="logo-crop">
+        <picture>
+          <source type="image/avif" srcset="assets/binova-logo-600.avif 1x, assets/binova-logo-1200.avif 2x">
+          <img src="assets/binova-logo-600.webp" srcset="assets/binova-logo-600.webp 1x, assets/binova-logo-1200.webp 2x" width="600" height="300" alt="BINOVA SYSTEMS" decoding="async" fetchpriority="high">
+        </picture>
+      </span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Navigation principale" data-i18n-attr="aria-label=nav_label">
+      <a href="#accueil" data-i18n="nav_home">Accueil</a>
+      <a href="#solutions" data-i18n="nav_solutions">Solutions</a>
+      <a href="#realisations" data-i18n="nav_work">Réalisations</a>
+      <a href="#approche" data-i18n="nav_approach">Approche</a>
+      <a href="#fondateur" data-i18n="nav_founder">Fondateur</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+
+    <div class="header-tools">
+      <div class="lang" role="group" aria-label="Langue" data-i18n-attr="aria-label=lang_label">
+        <button type="button" data-lang="fr" aria-pressed="true" lang="fr" title="Français">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+      </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label=menu_open" aria-label="Ouvrir le menu">
+        <svg class="ic ic-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="ic ic-close" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ================= ACCUEIL ================= -->
+<section class="hero" id="accueil" aria-labelledby="hero-title">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <h1 id="hero-title" data-i18n="hero_title">Les problèmes méritent mieux que des solutions ordinaires.</h1>
+      <p class="lede" data-i18n="hero_lede">Nous transformons les besoins opérationnels en systèmes numériques conçus pour simplifier le travail, structurer les données et améliorer les performances.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#solutions"><span data-i18n="hero_cta1">Découvrir nos solutions</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line-light" href="#contact" data-i18n="hero_cta2">Parlons de votre projet</a>
+      </div>
+      <p class="signature"><span>Ideas into systems.</span> <span>Systems into impact.</span></p>
+      <p class="audience" data-i18n="hero_audience">Pour les entreprises, institutions, établissements scolaires, organisations, associations, agences, entrepreneurs et particuliers ayant un besoin numérique concret.</p>
+    </div>
+
+    <figure class="sysmap" aria-labelledby="sysmap-cap">
+      <svg class="sysmap-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path class="flow" d="M50 50 H24 V27"/>
+        <path class="flow" d="M50 50 H76 V27"/>
+        <path class="flow" d="M50 50 H24 V73"/>
+        <path class="flow" d="M50 50 H76 V73"/>
+      </svg>
+
+      <div class="node-core">
+        <span class="logo-crop">
+          <picture>
+            <source type="image/avif" srcset="assets/binova-logo-600.avif 1x, assets/binova-logo-1200.avif 2x">
+            <img src="assets/binova-logo-600.webp" srcset="assets/binova-logo-600.webp 1x, assets/binova-logo-1200.webp 2x" width="600" height="300" alt="BINOVA SYSTEMS" decoding="async">
+          </picture>
+        </span>
+      </div>
+
+      <a class="node node-tl" href="#elimu" data-i18n-attr="aria-label=node_elimu">
+        <picture>
+          <source type="image/avif" srcset="assets/binova-elimu-256.avif 1x, assets/binova-elimu-512.avif 2x">
+          <img src="assets/binova-elimu-256.webp" srcset="assets/binova-elimu-256.webp 1x, assets/binova-elimu-512.webp 2x" width="256" height="256" alt="Icône du logiciel ELIMU" data-i18n-attr="alt=alt_elimu" decoding="async">
+        </picture>
+        <span class="node-label"><b>ELIMU</b><i data-i18n="chip_online">En ligne</i></span>
+      </a>
+      <a class="node node-tr" href="#extractor" data-i18n-attr="aria-label=node_extractor">
+        <picture>
+          <source type="image/avif" srcset="assets/binova-extractor-256.avif 1x, assets/binova-extractor-512.avif 2x">
+          <img src="assets/binova-extractor-256.webp" srcset="assets/binova-extractor-256.webp 1x, assets/binova-extractor-512.webp 2x" width="256" height="256" alt="Icône de la solution EXTRACTOR" data-i18n-attr="alt=alt_extractor" decoding="async">
+        </picture>
+        <span class="node-label"><b>EXTRACTOR</b><i class="is-private" data-i18n="chip_private">Privé</i></span>
+      </a>
+      <a class="node node-bl" href="#mve" data-i18n-attr="aria-label=node_mve">
+        <picture>
+          <source type="image/avif" srcset="assets/binova-mve-256.avif 1x, assets/binova-mve-512.avif 2x">
+          <img src="assets/binova-mve-256.webp" srcset="assets/binova-mve-256.webp 1x, assets/binova-mve-512.webp 2x" width="256" height="256" alt="Emblème de la solution MVE" data-i18n-attr="alt=alt_mve" decoding="async">
+        </picture>
+        <span class="node-label"><b>MVE</b><i class="is-private" data-i18n="chip_private">Privé</i></span>
+      </a>
+      <a class="node node-br" href="#poissonnerie" data-i18n-attr="aria-label=node_pe">
+        <picture>
+          <source type="image/avif" srcset="assets/binova-poissonnerie-est-256.avif 1x, assets/binova-poissonnerie-est-512.avif 2x">
+          <img src="assets/binova-poissonnerie-est-256.webp" srcset="assets/binova-poissonnerie-est-256.webp 1x, assets/binova-poissonnerie-est-512.webp 2x" width="256" height="256" alt="Logo de la Poissonnerie de l’Est" data-i18n-attr="alt=alt_pe" decoding="async">
+        </picture>
+        <span class="node-label"><b>Poissonnerie de l’Est</b><i data-i18n="chip_online">En ligne</i></span>
+      </a>
+      <figcaption id="sysmap-cap" class="sr-only" data-i18n="sysmap_cap">Schéma : BINOVA SYSTEMS au centre, relié à ses quatre réalisations, ELIMU, EXTRACTOR, MVE et Poissonnerie de l’Est.</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt data-i18n="fact1_t">Réalisations présentées</dt><dd>4</dd></div>
+      <div><dt data-i18n="fact2_t">Accessibles en ligne</dt><dd>2</dd></div>
+      <div><dt data-i18n="fact3_t">Solutions privées</dt><dd>2</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= SOLUTIONS ================= -->
+<section class="section tone-soft" id="solutions" aria-labelledby="sol-title">
+  <div class="wrap split">
+    <div class="section-head sticky">
+      <h2 id="sol-title" data-i18n="sol_title">Ce que BINOVA conçoit</h2>
+      <p data-i18n="sol_intro">BINOVA SYSTEMS transforme des besoins opérationnels réels en outils numériques simples, structurés et utiles.</p>
+    </div>
+
+    <ol class="caps">
+      <li class="cap">
+        <span class="cap-ic"><svg class="ic" aria-hidden="true"><use href="#i-sys"/></svg></span>
+        <div class="cap-body">
+          <h3 data-i18n="cap1_t">Conception de systèmes</h3>
+          <p data-i18n="cap1_d">Nous concevons des outils adaptés aux rôles, aux flux de travail et aux décisions réelles d’une organisation.</p>
+        </div>
+        <ul class="chain" aria-hidden="true"><li data-i18n="cap1_a">Rôles</li><li data-i18n="cap1_b">Flux</li><li data-i18n="cap1_c">Décisions</li></ul>
+      </li>
+      <li class="cap">
+        <span class="cap-ic"><svg class="ic" aria-hidden="true"><use href="#i-auto"/></svg></span>
+        <div class="cap-body">
+          <h3 data-i18n="cap2_t">Automatisation</h3>
+          <p data-i18n="cap2_d">Nous réduisons les tâches répétitives et organisons les opérations afin de limiter les erreurs et les pertes de temps.</p>
+        </div>
+        <ul class="chain" aria-hidden="true"><li data-i18n="cap2_a">Tâche répétée</li><li data-i18n="cap2_b">Règle claire</li><li data-i18n="cap2_c">Moins d’erreurs</li></ul>
+      </li>
+      <li class="cap">
+        <span class="cap-ic"><svg class="ic" aria-hidden="true"><use href="#i-data"/></svg></span>
+        <div class="cap-body">
+          <h3 data-i18n="cap3_t">Données et rapports</h3>
+          <p data-i18n="cap3_d">Nous structurons les données pour faciliter le suivi, l’analyse et la production de rapports utiles.</p>
+        </div>
+        <ul class="chain" aria-hidden="true"><li data-i18n="cap3_a">Données</li><li data-i18n="cap3_b">Structure</li><li data-i18n="cap3_c">Rapports</li></ul>
+      </li>
+      <li class="cap">
+        <span class="cap-ic"><svg class="ic" aria-hidden="true"><use href="#i-product"/></svg></span>
+        <div class="cap-body">
+          <h3 data-i18n="cap4_t">Produits numériques</h3>
+          <p data-i18n="cap4_d">Nous créons des logiciels, portails, outils internes et expériences numériques adaptés à chaque contexte.</p>
+        </div>
+        <ul class="chain" aria-hidden="true"><li data-i18n="cap4_a">Logiciels</li><li data-i18n="cap4_b">Portails</li><li data-i18n="cap4_c">Outils internes</li></ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= RÉALISATIONS ================= -->
+<section class="section" id="realisations" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="section-head wide">
+      <h2 id="work-title" data-i18n="work_title">Réalisations et produits</h2>
+      <p data-i18n="work_intro">Deux projets sont accessibles publiquement. Deux solutions sont réservées aux organisations concernées : elles sont présentées sans capture d’écran ni donnée confidentielle.</p>
+    </div>
+
+    <h3 class="group-title"><span class="dot dot-gold"></span><span data-i18n="grp_public">Accessibles en ligne</span></h3>
+    <div class="public-grid">
+
+      <article class="project project-lead" id="elimu" aria-labelledby="elimu-t">
+        <div class="project-visual">
+          <picture>
+            <source type="image/avif" srcset="assets/binova-elimu-256.avif 256w, assets/binova-elimu-512.avif 512w" sizes="(max-width: 700px) 120px, 176px">
+            <img src="assets/binova-elimu-256.webp" srcset="assets/binova-elimu-256.webp 256w, assets/binova-elimu-512.webp 512w" sizes="(max-width: 700px) 120px, 176px" width="512" height="512" alt="Icône du logiciel ELIMU" data-i18n-attr="alt=alt_elimu" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="project-body">
+          <p class="meta"><span class="chip chip-online" data-i18n="status_elimu">Produit accessible en ligne</span><span class="cat" data-i18n="cat_elimu">Produit numérique</span></p>
+          <h4 id="elimu-t">ELIMU</h4>
+          <p data-i18n="desc_elimu">ELIMU est un logiciel de gestion scolaire et financière conçu pour structurer les opérations d’un établissement. Le projet repose sur une logique de fonctionnement locale : il permet d’organiser les informations scolaires, administratives et financières.</p>
+          <ul class="ticks">
+            <li data-i18n="elimu_1">Logiciel local et base de données locale</li>
+            <li data-i18n="elimu_2">Import et export Excel</li>
+            <li data-i18n="elimu_3">Sauvegardes</li>
+            <li data-i18n="elimu_4">Échanges structurés avec Google Sheets pour les données publiées</li>
+            <li data-i18n="elimu_5">Portails complémentaires lorsque cela est nécessaire</li>
+          </ul>
+          <a class="btn btn-dark" href="https://elimumanagement.vercel.app" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_open_elimu">Ouvrir ELIMU</span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
+        </div>
+      </article>
+
+      <article class="project" id="poissonnerie" aria-labelledby="pe-t">
+        <div class="project-visual">
+          <picture>
+            <source type="image/avif" srcset="assets/binova-poissonnerie-est-256.avif 256w, assets/binova-poissonnerie-est-512.avif 512w" sizes="(max-width: 700px) 120px, 176px">
+            <img src="assets/binova-poissonnerie-est-256.webp" srcset="assets/binova-poissonnerie-est-256.webp 256w, assets/binova-poissonnerie-est-512.webp 512w" sizes="(max-width: 700px) 120px, 176px" width="512" height="512" alt="Logo de la Poissonnerie de l’Est" data-i18n-attr="alt=alt_pe" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="project-body">
+          <p class="meta"><span class="chip chip-online" data-i18n="status_pe">Projet accessible en ligne</span><span class="cat" data-i18n="cat_pe">Site vitrine et commande</span></p>
+          <h4 id="pe-t">Poissonnerie de l’Est</h4>
+          <p data-i18n="desc_pe">Un site vitrine de commande conçu pour présenter l’offre et faciliter la prise de commande.</p>
+          <ul class="ticks">
+            <li data-i18n="pe_1">Identité visuelle et logo</li>
+            <li data-i18n="pe_2">Mise en avant de l’offre</li>
+            <li data-i18n="pe_3">Accès à la commande</li>
+            <li data-i18n="pe_4">Consultation confortable sur smartphone</li>
+          </ul>
+          <a class="btn btn-dark" href="https://www.poissonnerie-est.com" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_open_pe">Visiter le site</span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="group-title"><span class="dot dot-lock"></span><span data-i18n="grp_private">Solutions privées pour entreprises</span></h3>
+    <div class="private-grid">
+
+      <article class="project project-private" id="extractor" aria-labelledby="ex-t">
+        <div class="project-visual">
+          <picture>
+            <source type="image/avif" srcset="assets/binova-extractor-256.avif 256w, assets/binova-extractor-512.avif 512w" sizes="(max-width: 700px) 96px, 128px">
+            <img src="assets/binova-extractor-256.webp" srcset="assets/binova-extractor-256.webp 256w, assets/binova-extractor-512.webp 512w" sizes="(max-width: 700px) 96px, 128px" width="512" height="512" alt="Icône de la solution EXTRACTOR" data-i18n-attr="alt=alt_extractor" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="project-body">
+          <p class="meta"><span class="chip chip-private"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="status_private">Solution privée pour entreprises</span></span></p>
+          <h4 id="ex-t">EXTRACTOR</h4>
+          <p class="cat" data-i18n="cat_ex">Traitement de données et automatisation</p>
+          <p data-i18n="desc_ex">Application locale destinée au traitement de déclarations et de documents structurés. Solution privée conçue pour les organisations qui souhaitent structurer le traitement documentaire et la production de rapports.</p>
+          <ul class="ticks">
+            <li data-i18n="ex_1">Extraction de données depuis des déclarations</li>
+            <li data-i18n="ex_2">Traitement de fichiers PDF et XML</li>
+            <li data-i18n="ex_3">Génération de rapports, export Excel et PDF</li>
+            <li data-i18n="ex_4">Rapport financier optionnel</li>
+            <li data-i18n="ex_5">Fonctionnement local, outils complémentaires privés</li>
+          </ul>
+          <a class="btn btn-gold" data-wa="extractor" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20une%20pr%C3%A9sentation%20de%20la%20solution%20EXTRACTOR." target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="btn_demo">Demander une présentation</span><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
+        </div>
+      </article>
+
+      <article class="project project-private" id="mve" aria-labelledby="mve-t">
+        <div class="project-visual">
+          <picture>
+            <source type="image/avif" srcset="assets/binova-mve-256.avif 256w, assets/binova-mve-512.avif 512w" sizes="(max-width: 700px) 96px, 128px">
+            <img src="assets/binova-mve-256.webp" srcset="assets/binova-mve-256.webp 256w, assets/binova-mve-512.webp 512w" sizes="(max-width: 700px) 96px, 128px" width="512" height="512" alt="Emblème de la solution MVE" data-i18n-attr="alt=alt_mve" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="project-body">
+          <p class="meta"><span class="chip chip-private"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="status_private">Solution privée pour entreprises</span></span></p>
+          <h4 id="mve-t">MVE</h4>
+          <p class="cat" data-i18n="cat_mve">Collecte et structuration de données</p>
+          <p data-i18n="desc_mve">Solution privée de collecte et de structuration des données de terrain pour les organisations qui ont besoin d’une information plus claire et mieux organisée.</p>
+          <ul class="ticks">
+            <li data-i18n="mve_1">Collecte de données</li>
+            <li data-i18n="mve_2">Structuration et organisation des informations de terrain</li>
+            <li data-i18n="mve_3">Préparation des données pour l’analyse ou les rapports</li>
+          </ul>
+          <a class="btn btn-gold" data-wa="mve" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20une%20pr%C3%A9sentation%20de%20la%20solution%20MVE." target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="btn_demo">Demander une présentation</span><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPROCHE ================= -->
+<section class="section tone-dark" id="approche" aria-labelledby="app-title">
+  <div class="wrap">
+    <div class="section-head wide">
+      <h2 id="app-title" data-i18n="app_title">Une démarche qui part du terrain</h2>
+      <p data-i18n="app_intro">Un système utile commence par la compréhension du travail réel. BINOVA suit un chemin simple, du constat à l’accompagnement.</p>
+    </div>
+
+    <ol class="steps">
+      <li>
+        <span class="step-n" aria-hidden="true">1</span>
+        <h3 data-i18n="step1_t">Observer</h3>
+        <p data-i18n="step1_d">Comprendre les opérations réelles, les rôles et la manière dont l’information circule.</p>
+      </li>
+      <li>
+        <span class="step-n" aria-hidden="true">2</span>
+        <h3 data-i18n="step2_t">Identifier</h3>
+        <p data-i18n="step2_d">Repérer les blocages : tâches répétitives, données dispersées, rapports difficiles à produire.</p>
+      </li>
+      <li>
+        <span class="step-n" aria-hidden="true">3</span>
+        <h3 data-i18n="step3_t">Concevoir</h3>
+        <p data-i18n="step3_d">Construire un système adapté au contexte et simple à utiliser.</p>
+      </li>
+      <li>
+        <span class="step-n" aria-hidden="true">4</span>
+        <h3 data-i18n="step4_t">Accompagner</h3>
+        <p data-i18n="step4_d">Suivre le projet numérique avec l’organisation pour qu’il serve réellement ses opérations.</p>
+      </li>
+    </ol>
+
+    <div class="audience-block">
+      <h3 data-i18n="who_t">Pour qui ?</h3>
+      <ul class="pills">
+        <li data-i18n="who_1">Entreprises</li>
+        <li data-i18n="who_2">Institutions</li>
+        <li data-i18n="who_3">Établissements scolaires</li>
+        <li data-i18n="who_4">Organisations</li>
+        <li data-i18n="who_5">Associations</li>
+        <li data-i18n="who_6">Agences</li>
+        <li data-i18n="who_7">Entrepreneurs</li>
+        <li data-i18n="who_8">Particuliers avec un besoin concret</li>
+      </ul>
+      <p class="be-new"><b>BINOVA</b> <span data-i18n="be_new">se lit « BE NEW ».</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FONDATEUR ================= -->
+<section class="section" id="fondateur" aria-labelledby="fd-title">
+  <div class="wrap founder">
+    <div class="founder-photo">
+      <picture>
+        <source type="image/avif" srcset="assets/binova-profil-600.avif 600w, assets/binova-profil-900.avif 900w" sizes="(max-width: 700px) 80vw, 420px">
+        <img src="assets/binova-profil-600.webp" srcset="assets/binova-profil-600.webp 600w, assets/binova-profil-900.webp 900w" sizes="(max-width: 700px) 80vw, 420px" width="600" height="743" alt="Portrait de Shadrack TAWAMO BIN-FATAKI, fondateur de BINOVA SYSTEMS" data-i18n-attr="alt=alt_founder" loading="lazy" decoding="async">
+      </picture>
+    </div>
+    <div class="founder-copy">
+      <h2 id="fd-title">Shadrack TAWAMO <span class="nobr">BIN-FATAKI</span></h2>
+      <p class="role">Founder &amp; Systems Designer</p>
+      <p data-i18n="fd_p1">BINOVA SYSTEMS est fondée par Shadrack TAWAMO BIN-FATAKI, avec une conviction simple : la technologie doit clarifier le travail, structurer l’information et aider les personnes à mieux agir.</p>
+      <p data-i18n="fd_p2">Sa démarche commence par l’observation des opérations réelles, l’identification des blocages, puis la conception d’un système adapté au contexte.</p>
+      <div class="actions">
+        <a class="btn btn-dark" href="#contact" data-i18n="fd_btn1">Contacter BINOVA</a>
+        <a class="btn btn-wa" data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="fd_btn2">Écrire sur WhatsApp</span><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
+        <a class="btn btn-line-dark" href="mailto:conctactbinova@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="fd_btn3">Envoyer un e-mail</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section tone-soft" id="contact" aria-labelledby="ct-title">
+  <div class="wrap contact">
+    <div class="contact-info">
+      <h2 id="ct-title" data-i18n="ct_title">Parlons de votre projet</h2>
+      <p data-i18n="ct_intro">Décrivez votre besoin opérationnel. BINOVA vous répond par e-mail ou sur WhatsApp.</p>
+
+      <ul class="channels">
+        <li>
+          <span class="ch-ic"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <div><span class="ch-k" data-i18n="ct_email">E-mail</span><a href="mailto:conctactbinova@gmail.com">conctactbinova@gmail.com</a></div>
+        </li>
+        <li>
+          <span class="ch-ic"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></span>
+          <div><span class="ch-k">WhatsApp</span><a data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer">+243 977 849 144</a></div>
+        </li>
+      </ul>
+
+      <div class="actions">
+        <a class="btn btn-wa" data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="ct_btn_wa">Écrire sur WhatsApp</span><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
+        <a class="btn btn-dark" href="mailto:conctactbinova@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="ct_btn_mail">Envoyer un e-mail</span></a>
+      </div>
+    </div>
+
+    <form class="form" id="contact-form" action="mailto:conctactbinova@gmail.com" method="post" enctype="text/plain" novalidate>
+      <h3 data-i18n="form_t">Préparer un message</h3>
+      <div class="field">
+        <label for="f-name" data-i18n="f_name">Nom</label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="f-org" data-i18n="f_org">Organisation (facultatif)</label>
+        <input id="f-org" name="org" type="text" autocomplete="organization">
+      </div>
+      <div class="field">
+        <label for="f-mail" data-i18n="f_mail">Votre e-mail</label>
+        <input id="f-mail" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="f-msg" data-i18n="f_msg">Votre besoin</label>
+        <textarea id="f-msg" name="message" rows="5" required></textarea>
+      </div>
+      <p class="form-error" id="form-error" role="alert" hidden data-i18n="f_error">Merci de renseigner votre nom, un e-mail valide et votre besoin.</p>
+      <button class="btn btn-gold" type="submit"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="f_send">Préparer l’e-mail</span></button>
+      <p class="form-note" data-i18n="f_note">Aucune donnée n’est enregistrée sur ce site : le bouton ouvre votre application e-mail avec le message prérempli, à envoyer vous-même.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= PIED DE PAGE ================= -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="foot-brand">
+      <span class="logo-tile">
+        <span class="logo-crop">
+          <picture>
+            <source type="image/avif" srcset="assets/binova-logo-600.avif 1x, assets/binova-logo-1200.avif 2x">
+            <img src="assets/binova-logo-600.webp" srcset="assets/binova-logo-600.webp 1x, assets/binova-logo-1200.webp 2x" width="600" height="300" alt="BINOVA SYSTEMS" loading="lazy" decoding="async">
+          </picture>
+        </span>
+      </span>
+      <p class="foot-sign">Ideas into systems.<br>Systems into impact.</p>
+    </div>
+
+    <nav aria-label="Pied de page" data-i18n-attr="aria-label=foot_nav">
+      <h2 class="foot-h" data-i18n="foot_nav_t">Navigation</h2>
+      <ul>
+        <li><a href="#accueil" data-i18n="nav_home">Accueil</a></li>
+        <li><a href="#solutions" data-i18n="nav_solutions">Solutions</a></li>
+        <li><a href="#realisations" data-i18n="nav_work">Réalisations</a></li>
+        <li><a href="#approche" data-i18n="nav_approach">Approche</a></li>
+        <li><a href="#fondateur" data-i18n="nav_founder">Fondateur</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="foot-h" data-i18n="foot_public">Projets publics</h2>
+      <ul>
+        <li><a href="https://elimumanagement.vercel.app" target="_blank" rel="noopener noreferrer">ELIMU <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a></li>
+        <li><a href="https://www.poissonnerie-est.com" target="_blank" rel="noopener noreferrer">Poissonnerie de l’Est <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a></li>
+      </ul>
+      <p class="foot-private"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="foot_private">EXTRACTOR et MVE sont des solutions privées, réservées aux organisations concernées.</span></p>
+    </div>
+
+    <div>
+      <h2 class="foot-h" data-i18n="foot_contact">Contact</h2>
+      <ul>
+        <li><a href="mailto:conctactbinova@gmail.com">conctactbinova@gmail.com</a></li>
+        <li><a data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer">WhatsApp : +243 977 849 144<span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a></li>
+        <li><a href="tel:+243977849144" data-i18n="foot_call">Appeler : +243 977 849 144</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap foot-bottom">
+    <p>© <span id="year">2026</span> BINOVA SYSTEMS. <span data-i18n="foot_rights">Tous droits réservés.</span></p>
+    <p><span lang="fr">Site disponible en français et en anglais</span> · <span lang="en">Available in French and English</span></p>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
