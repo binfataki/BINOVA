@@ -1,15 +1,5 @@
 # BINOVA SYSTEMS — portail vitrine
 
-## Déploiement GitHub Pages
-
-1. Créer un dépôt GitHub vide.
-2. Importer le contenu de ce dossier à la racine du dépôt, en conservant `index.html` à la racine.
-3. Aller dans **Settings → Pages** et choisir **GitHub Actions** comme source.
-4. Envoyer les fichiers sur la branche `main`.
-5. Le workflow `.github/workflows/deploy-pages.yml` publiera automatiquement le portail.
-
-Le portail est statique : aucune clé secrète, base de données ou serveur n'est nécessaire.
-
 Site statique, bilingue (FR / EN), sans backend, sans base de données, sans clé API.
 Il se déploie tel quel sur GitHub Pages, Vercel, Netlify ou n'importe quel hébergement statique.
 
@@ -42,7 +32,7 @@ python3 -m http.server 8000
 - **Textes anglais** : objet `EN` en haut de `script.js` (une clé par texte, repérée par `data-i18n` dans le HTML).
 - **Messages WhatsApp préremplis** : objet `WA` dans `script.js`.
 - **Coordonnées** : `index.html` (liens `mailto:`, `tel:`, `wa.me`) et constantes `EMAIL` / `WA_NUMBER` dans `script.js`.
-  L'adresse e-mail est conservée exactement comme fournie : `conctactbinova@gmail.com`.
+  L'adresse e-mail est conservée exactement comme fournie : `binovasystems@gmail.com`.
 
 ## Formulaire de contact
 
@@ -54,3 +44,4 @@ tiers (Formspree, Netlify Forms, etc.), à décider par BINOVA.
 
 Les réalisations présentées sont ELIMU, EXTRACTOR, MVE et la Poissonnerie de l'Est. Aucune capture d'écran, statistique,
 référence client ou fonctionnalité non confirmée n'est affichée. EXTRACTOR et MVE sont présentés comme des solutions privées.
+

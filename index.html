@@ -2,16 +2,423 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>BINOVA SYSTEMS — Ideas into systems. Systems into impact.</title>
   <meta name="description" content="BINOVA SYSTEMS transforme des besoins opérationnels réels en outils numériques simples, structurés et utiles : systèmes, automatisation, données, rapports et produits numériques." data-i18n-attr="content=meta_desc">
   <meta name="theme-color" content="#172B35">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BINOVA SYSTEMS">
+  <meta property="og:title" content="BINOVA SYSTEMS — Ideas into systems. Systems into impact.">
+  <meta property="og:description" content="Des besoins opérationnels réels transformés en outils numériques simples, structurés et utiles.">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"BINOVA SYSTEMS","description":"Systèmes numériques, automatisation, données, rapports et produits numériques.","email":"binovasystems@gmail.com","telephone":"+243977849144","founder":{"@type":"Person","name":"Shadrack TAWAMO BIN-FATAKI","jobTitle":"Founder & Systems Designer"}}
+  </script>
+
+<style>
+/* =====================================================================
+   BINOVA SYSTEMS — portail vitrine
+   Fichier unique : aucune feuille de style ni script externe requis.
+   ===================================================================== */
+@font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Manrope";src:url("assets/fonts/manrope.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+
+:root{
+  --petrol:#172B35; --deep:#0D1B23; --graphite:#26343D; --steel:#26475A;
+  --gold:#DDA34C; --gold-2:#F0C57E; --gold-ink:#8A5A14;
+  --soft:#F3F5F6; --soft-2:#E9EEF0; --white:#fff;
+  --ink:#172B35; --muted:#4B5C65; --line:rgba(23,43,53,.12); --line-d:rgba(255,255,255,.14);
+  --wa:#176B42; --err:#B3261E;
+  --r-sm:10px; --r-md:16px; --r-lg:24px;
+  --sh-1:0 1px 2px rgba(13,27,35,.06),0 10px 28px rgba(13,27,35,.08);
+  --sh-2:0 2px 4px rgba(13,27,35,.06),0 28px 60px rgba(13,27,35,.16);
+  --fd:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --fb:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif;
+  --hh:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1rem/1.65 var(--fb);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{max-width:100%}
+img{height:auto}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--petrol);outline-offset:3px;border-radius:6px}
+.dark :focus-visible,.site-footer :focus-visible,.hero :focus-visible{outline-color:var(--gold-2)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:100;background:var(--petrol);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;transition:top .2s}
+.skip-link:focus{top:12px}
+.ic{width:20px;height:20px;flex:none}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+
+/* ---------- Logo (le fichier a un fond quasi blanc : recadrage) ---------- */
+.logo-crop{--logo-w:150px;position:relative;display:block;overflow:hidden;width:var(--logo-w);aspect-ratio:3.14/1}
+.logo-crop picture{display:block}
+.logo-crop img{position:absolute;left:-5.5%;top:-34.5%;width:109.9%;height:auto;max-width:none;filter:brightness(1.012)}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:14px;border:1.5px solid transparent;font:700 .95rem/1 var(--fb);text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn .ic{width:18px;height:18px;transition:transform .2s}
+.btn:hover .ic-arrow{transform:translateX(3px)}
+.btn-gold{background:linear-gradient(180deg,var(--gold-2),var(--gold));color:var(--petrol);box-shadow:0 8px 22px rgba(221,163,76,.35)}
+.btn-gold:hover{box-shadow:0 14px 30px rgba(221,163,76,.45)}
+.btn-dark{background:var(--petrol);color:#fff;box-shadow:0 8px 22px rgba(23,43,53,.22)}
+.btn-dark:hover{background:var(--graphite);box-shadow:0 14px 30px rgba(23,43,53,.3)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px rgba(23,107,66,.28)}
+.btn-wa:hover{background:#1d7c4d}
+.btn-line-light{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.04)}
+.btn-line-light:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.6)}
+.btn-line-dark{border-color:rgba(23,43,53,.28);color:var(--petrol);background:transparent}
+.btn-line-dark:hover{background:rgba(23,43,53,.06);border-color:var(--petrol)}
+.btn-sm{min-height:44px;padding:0 18px;font-size:.88rem;border-radius:12px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* ---------- En-tête ---------- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.85);-webkit-backdrop-filter:saturate(1.5) blur(16px);backdrop-filter:saturate(1.5) blur(16px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
+.site-header.scrolled{border-color:var(--line);box-shadow:0 8px 28px rgba(13,27,35,.07)}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:3px;transform-origin:0 50%;transform:scaleX(var(--p,0));background:linear-gradient(90deg,var(--gold),var(--gold-2));pointer-events:none}
+.header-inner{height:var(--hh);display:flex;align-items:center;gap:20px;width:min(1200px,100% - 48px);margin-inline:auto}
+.brand{display:block;flex:none;text-decoration:none}
+.brand .logo-crop{--logo-w:158px}
+.nav{display:flex;gap:2px;margin-inline:auto}
+.nav a{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:.92rem;font-weight:600;text-decoration:none;color:var(--muted);border-radius:10px;transition:color .2s,background .2s}
+.nav a::after{content:"";position:absolute;left:14px;right:14px;bottom:6px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav a:hover{color:var(--petrol);background:rgba(23,43,53,.04)}
+.nav a[aria-current="true"]{color:var(--petrol)}
+.nav a[aria-current="true"]::after,.nav a:hover::after{transform:scaleX(1)}
+.header-tools{display:flex;align-items:center;gap:10px;flex:none}
+.lang{display:inline-flex;padding:3px;background:var(--soft);border:1px solid var(--line);border-radius:12px}
+.lang button{min-width:42px;height:34px;border:0;background:transparent;border-radius:9px;font-size:.8rem;font-weight:800;letter-spacing:.04em;color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
+.lang button[aria-pressed="true"]{background:var(--petrol);color:#fff}
+.lang button:not([aria-pressed="true"]):hover{color:var(--petrol)}
+.menu-btn{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--petrol);cursor:pointer;place-items:center}
+.menu-btn .ic{width:22px;height:22px}
+.menu-btn .ic-close{display:none}
+.menu-btn[aria-expanded="true"] .ic-open{display:none}
+.menu-btn[aria-expanded="true"] .ic-close{display:block}
+
+/* ---------- Titres de section ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:800 .78rem/1 var(--fb);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+.eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--gold)}
+.dark .eyebrow{color:var(--gold-2)}
+.section{position:relative;padding:112px 0}
+.tone-soft{background:var(--soft)}
+.dark{background:radial-gradient(800px 460px at 100% 0,rgba(221,163,76,.14),transparent 60%),linear-gradient(165deg,#1B3441,#0D1B23 75%);color:#fff}
+.section-head{display:grid;grid-template-columns:1.05fr .95fr;gap:24px 64px;align-items:end}
+.section-head h2{margin-top:18px}
+h2{font:700 clamp(2.1rem,4.2vw,3.2rem)/1.05 var(--fd);letter-spacing:-.035em;text-wrap:balance}
+.section-head p{color:var(--muted);font-size:1.08rem;max-width:56ch}
+.dark .section-head p{color:rgba(255,255,255,.74)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;isolation:isolate;color:#fff;padding:88px 0 168px;background:radial-gradient(900px 520px at 88% -8%,rgba(221,163,76,.24),transparent 60%),radial-gradient(760px 520px at -4% 104%,rgba(48,110,140,.38),transparent 62%),linear-gradient(160deg,#1C3643 0%,#0D1B23 72%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.13) 1.2px,transparent 1.5px);background-size:36px 36px;-webkit-mask-image:linear-gradient(180deg,#000 10%,transparent 88%);mask-image:linear-gradient(180deg,#000 10%,transparent 88%)}
+.hero-inner{display:grid;grid-template-columns:1.04fr .96fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.06);font:700 .82rem/1.2 var(--fb);color:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(221,163,76,.22)}
+h1{margin-top:26px;font:700 clamp(2.5rem,5.4vw,4.3rem)/1.02 var(--fd);letter-spacing:-.04em;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(95deg,var(--gold-2),var(--gold) 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{margin-top:26px;max-width:54ch;font-size:clamp(1.05rem,1.5vw,1.2rem);line-height:1.7;color:rgba(255,255,255,.8)}
+.hero .actions{margin-top:36px}
+.audience{margin-top:40px;padding-top:24px;border-top:1px solid var(--line-d);max-width:56ch;font-size:.9rem;color:rgba(255,255,255,.62)}
+
+/* Carte du système */
+.sysmap{position:relative;width:min(100%,560px);aspect-ratio:1;margin-inline:auto;container-type:inline-size}
+.sysmap-glow{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,rgba(221,163,76,.28),transparent 68%);filter:blur(10px)}
+.sysmap-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.sysmap-lines path{fill:none;stroke-linecap:round}
+.sysmap-lines .rail{stroke:rgba(221,163,76,.25);stroke-width:.9}
+.sysmap-lines .flow{stroke:var(--gold-2);stroke-width:.9;stroke-dasharray:1.2 4;animation:flow 2.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20.8}}
+.core{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:3;width:38%;padding:11px 15px;background:#fff;border-radius:20px;box-shadow:0 22px 50px rgba(0,0,0,.35),0 0 0 6px rgba(255,255,255,.1)}
+.core::before{content:"";position:absolute;inset:-14px;border-radius:30px;border:1.5px solid rgba(221,163,76,.45);animation:pulse 3.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.92);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.core .logo-crop{--logo-w:100%}
+.tile{position:absolute;z-index:2;width:34%;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;gap:1.4cqw;padding:4.2cqw 1.6cqw 3.4cqw;text-align:center;text-decoration:none;color:#fff;background:linear-gradient(180deg,rgba(32,58,72,.92),rgba(18,36,46,.94));border:1px solid var(--line-d);border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.3);transition:transform .3s,border-color .3s,box-shadow .3s}
+.tile:hover{transform:translateY(-6px);border-color:rgba(221,163,76,.6);box-shadow:0 26px 50px rgba(0,0,0,.4)}
+.tile picture{display:block;width:60%}
+.tile img{display:block;width:100%;height:auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))}
+.tile-label{display:flex;flex-direction:column;align-items:center;gap:3px;line-height:1.15}
+.tile-label b{font:700 clamp(.66rem,2.6cqw,.92rem)/1.15 var(--fb)}
+.tile-label i{font:800 clamp(.5rem,1.9cqw,.66rem)/1 var(--fb);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#7FD6A5}
+.tile-label i.is-private{color:var(--gold-2)}
+.t-tl{left:21%;top:21%}.t-tr{left:79%;top:21%}.t-bl{left:21%;top:79%}.t-br{left:79%;top:79%}
+
+/* Chiffres clés */
+.facts-wrap{position:relative;z-index:5;margin-top:-84px;background:linear-gradient(180deg,transparent 84px,var(--soft) 84px)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-2);padding:10px}
+.facts>div{display:flex;flex-direction:column-reverse;gap:2px;padding:20px 28px}
+.facts>div+div{border-left:1px solid var(--line)}
+.facts dd{font:700 clamp(2.4rem,4vw,3.3rem)/1 var(--fd);letter-spacing:-.04em;color:var(--petrol)}
+.facts dt{font-size:.92rem;font-weight:600;color:var(--muted)}
+
+/* ---------- Solutions ---------- */
+#solutions{padding-top:136px}
+.sol-grid{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:start;margin-top:60px}
+.sol-visual{position:sticky;top:calc(var(--hh) + 28px);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-2);background:var(--petrol);line-height:0}
+.sol-visual img{display:block;width:100%;height:auto}
+.caps{display:grid;gap:16px}
+.cap{position:relative;display:grid;grid-template-columns:auto 1fr;gap:22px;padding:28px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);transition:transform .3s,box-shadow .3s,border-color .3s}
+.cap:hover{transform:translateY(-4px);box-shadow:var(--sh-1);border-color:rgba(221,163,76,.7)}
+.cap-ic{width:58px;height:58px;display:grid;place-items:center;border-radius:17px;color:var(--gold-2);background:linear-gradient(140deg,var(--steel),var(--petrol));box-shadow:0 10px 22px rgba(23,43,53,.25)}
+.cap-ic .ic{width:27px;height:27px}
+.cap-n{position:absolute;top:22px;right:26px;font:700 .85rem var(--fd);letter-spacing:.1em;color:rgba(23,43,53,.28)}
+.cap h3{font:700 1.34rem/1.2 var(--fd);letter-spacing:-.02em;padding-right:36px}
+.cap p{margin-top:8px;color:var(--muted)}
+.chain{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:18px}
+.chain li{position:relative;padding:6px 13px;border-radius:999px;background:var(--soft);font-size:.8rem;font-weight:700;color:var(--petrol)}
+.chain li+li::before{content:"";position:absolute;left:-19px;top:50%;width:13px;height:2px;border-radius:2px;background:var(--gold)}
+.chain li+li::after{content:"";position:absolute;left:-9px;top:50%;width:6px;height:6px;border-top:2px solid var(--gold);border-right:2px solid var(--gold);transform:translateY(-50%) rotate(45deg)}
+
+/* ---------- Réalisations ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:44px}
+.filters button{min-height:44px;padding:0 20px;border:1.5px solid var(--line);border-radius:999px;background:#fff;font-size:.88rem;font-weight:700;color:var(--muted);cursor:pointer;transition:all .2s}
+.filters button:hover{border-color:var(--petrol);color:var(--petrol)}
+.filters button[aria-pressed="true"]{background:var(--petrol);border-color:var(--petrol);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-top:28px}
+.project{display:flex;flex-direction:column;overflow:hidden;border-radius:var(--r-lg);background:#fff;border:1px solid var(--line);transition:transform .3s,box-shadow .3s,border-color .3s;grid-column:span 6;container-type:inline-size}
+.project[hidden]{display:none}
+.project:hover{transform:translateY(-5px);box-shadow:var(--sh-2)}
+.p-lead{grid-column:span 7}.p-side{grid-column:span 5}
+.project-visual{position:relative;display:grid;place-items:center;min-height:230px;padding:34px;background:radial-gradient(circle at 50% 40%,#fff,transparent 70%),linear-gradient(140deg,#E6EDF0,#F7F9FA)}
+.project-visual::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(23,43,53,.08) 1.2px,transparent 1.5px);background-size:22px 22px;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%);mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%)}
+.project-visual picture{position:relative;display:block;width:clamp(128px,32%,176px)}
+.project-visual img{display:block;width:100%;filter:drop-shadow(0 18px 24px rgba(23,43,53,.28));transition:transform .4s}
+.project:hover .project-visual img{transform:scale(1.05) rotate(-1.5deg)}
+.project-body{display:flex;flex-direction:column;gap:14px;flex:1;padding:30px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.01em}
+.chip-online{background:rgba(23,107,66,.1);color:var(--wa)}
+.chip-online::before{content:"";width:7px;height:7px;border-radius:50%;background:#1FA463;box-shadow:0 0 0 3px rgba(31,164,99,.2)}
+.chip-private{background:rgba(221,163,76,.16);color:var(--gold-2)}
+.chip-private .ic{width:14px;height:14px}
+.cat{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.project h4{font:700 1.9rem/1.1 var(--fd);letter-spacing:-.03em}
+.project p{color:var(--muted)}
+.ticks{display:grid;gap:9px;margin:4px 0 10px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;line-height:1.5}
+.ticks .ic{width:20px;height:20px;padding:3px;margin-top:1px;border-radius:50%;background:rgba(221,163,76,.2);color:var(--gold-ink)}
+.project .btn{align-self:flex-start;margin-top:auto}
+.project-private{background:linear-gradient(160deg,#1E3A47,#0F2028);border-color:rgba(255,255,255,.08);color:#fff}
+.project-private:hover{box-shadow:0 28px 60px rgba(13,27,35,.4)}
+.project-private .project-body{padding:32px}
+.project-private p{color:rgba(255,255,255,.74)}
+.project-private .cat{color:var(--gold-2)}
+.project-private .ticks .ic{background:rgba(221,163,76,.18);color:var(--gold-2)}
+.private-head{display:flex;align-items:center;gap:20px}
+.private-head .ico{flex:none;width:92px;height:92px;display:grid;place-items:center;border-radius:22px;background:rgba(255,255,255,.07);border:1px solid var(--line-d)}
+.private-head .ico picture{display:block;width:70px}
+.private-head .ico img{display:block;width:100%;filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+.private-head .meta{margin-bottom:8px}
+
+/* ---------- Approche ---------- */
+.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:64px}
+.steps{position:relative;display:grid;gap:8px}
+.steps li{position:relative;display:grid;grid-template-columns:56px 1fr;gap:22px;padding:22px 24px;border-radius:var(--r-md);transition:background .3s}
+.steps li:hover{background:rgba(255,255,255,.05)}
+.steps li:not(:last-child)::before{content:"";position:absolute;left:51px;top:76px;bottom:-14px;width:2px;background:linear-gradient(var(--gold),rgba(221,163,76,.1))}
+.step-n{width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(140deg,var(--gold-2),var(--gold));color:var(--petrol);font:700 1.3rem var(--fd);box-shadow:0 0 0 6px rgba(221,163,76,.16)}
+.steps h3{font:700 1.4rem/1.2 var(--fd);letter-spacing:-.02em}
+.steps p{margin-top:6px;color:rgba(255,255,255,.72)}
+.app-visual{border-radius:var(--r-lg);overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4);line-height:0;border:1px solid var(--line-d)}
+.app-visual img{display:block;width:100%;height:auto}
+.audience-block{display:grid;grid-template-columns:auto 1fr;gap:20px 40px;align-items:center;margin-top:80px;padding:34px 38px;border:1px solid var(--line-d);border-radius:var(--r-lg);background:rgba(255,255,255,.04)}
+.audience-block h3{font:700 1.5rem var(--fd);letter-spacing:-.02em}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills li{padding:9px 16px;border:1px solid rgba(255,255,255,.18);border-radius:999px;background:rgba(255,255,255,.05);font-size:.9rem;font-weight:600;color:rgba(255,255,255,.9)}
+.be-new{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line-d);font:700 clamp(1.3rem,2.6vw,1.8rem)/1.2 var(--fd);letter-spacing:-.02em;color:rgba(255,255,255,.85)}
+.be-new b{color:var(--gold-2)}
+.be-new-explanation{grid-column:1/-1;margin:-8px 0 0;max-width:760px;color:rgba(255,255,255,.68);font-size:1.05rem;line-height:1.65}
+
+/* ---------- Fondateur ---------- */
+.founder{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:center}
+.founder-photo{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:900/1100;background:var(--petrol) url("assets/illustrations/binova-fondateur-background.svg") center/cover no-repeat;box-shadow:var(--sh-2)}
+.founder-photo img{position:absolute;left:4%;bottom:0;width:92%;height:auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.35))}
+.founder-photo::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);pointer-events:none}
+.founder-copy h2{margin-top:18px;font-size:clamp(2.2rem,4.6vw,3.6rem);letter-spacing:-.045em}
+.nobr{white-space:nowrap}
+.role{margin-top:16px;font:800 .82rem/1 var(--fb);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
+.founder-copy .quote{margin-top:30px;padding-left:24px;border-left:3px solid var(--gold);font:600 clamp(1.15rem,1.9vw,1.4rem)/1.5 var(--fd);letter-spacing:-.015em;color:var(--petrol)}
+.founder-copy .quote,.lede,.section-head p,.founder-copy .more{text-wrap:pretty}
+.founder-copy .more{margin-top:22px;color:var(--muted);font-size:1.05rem;max-width:58ch}
+.founder-copy .actions{margin-top:34px}
+
+/* ---------- Contact ---------- */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact-info h2{margin-top:18px}
+.contact-info>p{margin-top:18px;color:var(--muted);font-size:1.08rem;max-width:48ch}
+.channels{display:grid;gap:14px;margin-top:34px}
+.channels li{display:flex;align-items:center;gap:18px;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:var(--r-md);transition:border-color .2s,box-shadow .2s,transform .2s}
+.channels li:hover{border-color:rgba(221,163,76,.7);box-shadow:var(--sh-1);transform:translateY(-2px)}
+.ch-ic{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(140deg,var(--steel),var(--petrol));color:var(--gold-2)}
+.channels .ch-k{display:block;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.channels a{font-weight:700;font-size:1.05rem;text-decoration:none;overflow-wrap:anywhere}
+.channels a:hover{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.contact-visual{margin-top:30px;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-1);line-height:0}
+.contact-visual img{display:block;width:100%;height:auto}
+.form{padding:40px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-2)}
+.form h3{font:700 1.6rem/1.2 var(--fd);letter-spacing:-.025em}
+.field{margin-top:20px}
+.field label{display:block;margin-bottom:8px;font-size:.88rem;font-weight:700}
+.field input,.field textarea{width:100%;min-height:54px;padding:14px 16px;border:1.5px solid rgba(23,43,53,.2);border-radius:12px;background:#fff;font-size:1rem;transition:border-color .2s,box-shadow .2s}
+.field textarea{min-height:140px;resize:vertical}
+.field input:hover,.field textarea:hover{border-color:rgba(23,43,53,.45)}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--petrol);box-shadow:0 0 0 4px rgba(221,163,76,.35)}
+.field [aria-invalid="true"]{border-color:var(--err);box-shadow:0 0 0 3px rgba(179,38,30,.12)}
+.form-error{margin-top:18px;padding:12px 16px;border-radius:12px;background:rgba(179,38,30,.08);color:var(--err);font-weight:700;font-size:.92rem}
+.form-error[hidden]{display:none}
+.form .btn{width:100%;margin-top:24px}
+.form-note{margin-top:16px;font-size:.84rem;color:var(--muted);line-height:1.55}
+
+/* ---------- Pied de page ---------- */
+.site-footer{background:var(--deep);color:rgba(255,255,255,.72);padding:80px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1.3fr;gap:48px}
+.logo-tile{display:inline-block;padding:12px 18px;background:#fff;border-radius:14px}
+.logo-tile .logo-crop{--logo-w:170px}
+.foot-sign{margin-top:22px;font:600 1.15rem/1.4 var(--fd);color:var(--gold-2)}
+.foot-h{margin-bottom:16px;font:800 .78rem/1.2 var(--fb);letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.site-footer li a{display:inline-flex;align-items:center;gap:6px;min-height:36px;text-decoration:none;overflow-wrap:anywhere;transition:color .2s}
+.site-footer li a:hover{color:#fff;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:4px}
+.site-footer li a .ic{width:14px;height:14px}
+.foot-private{display:flex;gap:10px;margin-top:14px;font-size:.88rem;line-height:1.5}
+.foot-private .ic{width:16px;height:16px;margin-top:3px;color:var(--gold)}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:64px;padding:26px 0 34px;border-top:1px solid var(--line-d);font-size:.86rem;color:rgba(255,255,255,.55)}
+.to-top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:55;width:50px;height:50px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--petrol);color:var(--gold-2);box-shadow:0 12px 28px rgba(13,27,35,.35);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--graphite)}
+
+/* ---------- Apparition au défilement ---------- */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ---------- Adaptation ---------- */
+@media (max-width:1060px){
+  .nav a{padding:0 10px}
+  .hero-inner{gap:36px}
+  .founder{gap:44px}
+  .contact{gap:40px}
+}
+@media (max-width:960px){
+  :root{--hh:68px}
+  .menu-btn{display:grid}
+  .brand .logo-crop{--logo-w:138px}
+  .nav{position:absolute;left:0;right:0;top:100%;display:none;flex-direction:column;gap:0;margin:0;padding:10px 24px 18px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 22px 40px rgba(13,27,35,.14)}
+  .nav.is-open{display:flex}
+  .nav a{min-height:52px;font-size:1rem;color:var(--petrol);border-bottom:1px solid var(--line);border-radius:0}
+  .nav a::after{display:none}
+  .nav a[aria-current="true"]{color:var(--gold-ink)}
+  .hero{padding:56px 0 148px}
+  .hero-inner{grid-template-columns:1fr}
+  .sysmap{width:min(100%,500px);margin-top:12px}
+  .section{padding:84px 0}
+  #solutions{padding-top:112px}
+  .section-head{grid-template-columns:1fr}
+  .sol-grid,.app-grid,.founder,.contact{grid-template-columns:1fr}
+  .sol-grid{gap:28px;margin-top:44px}
+  .sol-visual{position:static}
+  .app-grid{gap:40px;margin-top:44px}
+  .founder-photo{max-width:440px;margin-inline:auto;width:100%}
+  .p-lead,.p-side,.project{grid-column:1/-1}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:40px}
+  .foot-brand{grid-column:1/-1}
+}
+@media (max-width:640px){
+  .wrap,.header-inner{width:calc(100% - 36px)}
+  .lang button{min-width:38px}
+  .facts{grid-template-columns:1fr;padding:6px}
+  .facts>div{flex-direction:row-reverse;justify-content:space-between;align-items:center;padding:16px 20px}
+  .facts>div+div{border-left:0;border-top:1px solid var(--line)}
+  .facts dd{font-size:2.2rem}
+  .facts-wrap{margin-top:-96px;background:linear-gradient(180deg,transparent 96px,var(--soft) 96px)}
+  .cap{grid-template-columns:1fr;gap:16px;padding:24px}
+  .project-body,.project-private .project-body{padding:24px}
+  .form{padding:26px 22px}
+  .audience-block{grid-template-columns:1fr;padding:26px 22px}
+  .steps li{grid-template-columns:48px 1fr;gap:16px;padding:18px 8px}
+  .step-n{width:48px;height:48px}
+  .steps li:not(:last-child)::before{left:31px;top:66px}
+  .private-head{align-items:flex-start}
+  .private-head .ico{width:76px;height:76px}
+  .private-head .ico picture{width:58px}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{white-space:normal;text-align:center}
+  .actions .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+/* Fondateur : vue dédiée accessible uniquement depuis l’onglet */
+body:not(.founder-only) #fondateur{display:none}
+body.founder-only main>section:not(#fondateur){display:none}
+body.founder-only #fondateur{display:block;min-height:calc(100vh - 92px);padding-top:clamp(48px,8vw,110px)}
+body.founder-only .to-top{display:none}
+.founder-home-link{margin-left:10px}
+.js-ready #realisations .project{position:relative;cursor:default}
+.js-ready #realisations .project .detail-body{display:none}
+.js-ready #realisations .project .project-visual{display:none}
+.js-ready #realisations .project.is-open .detail-body{display:block}
+.project-peek{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:18px;padding:24px;min-height:150px;background:#fff;border:1px solid var(--line);cursor:pointer}
+.project-peek img{width:112px;height:112px;object-fit:contain;flex:none}
+.project-peek h3{min-width:0;margin:0;font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.08;font-family:var(--font-display,inherit);color:var(--petrol);overflow-wrap:anywhere}
+.project-peek .project-toggle{margin-left:0;white-space:nowrap;flex:none;border:1px solid var(--petrol);background:transparent;color:var(--petrol);padding:11px 14px;font:inherit;font-weight:700;cursor:pointer}
+.project-peek:hover{border-color:var(--gold);box-shadow:0 10px 24px rgba(23,43,53,.08)}
+.project-peek:hover .project-toggle{background:var(--gold)}
+.project.is-open .project-peek{border-color:var(--gold);background:#f8fafb}
+@media(max-width:700px){.project-peek{padding:18px;gap:14px}.project-peek img{width:78px;height:78px}.project-peek .project-toggle{font-size:12px;padding:9px}.project-peek h3{font-size:1.3rem}}
+@media(max-width:1200px){.project-peek{grid-template-columns:78px minmax(0,1fr);gap:14px}.project-peek img{width:78px;height:78px}.project-peek .project-toggle{grid-column:2;justify-self:start;margin-top:8px}}
+@media(max-width:700px){.project-peek{grid-template-columns:64px minmax(0,1fr);padding:18px}.project-peek img{width:64px;height:64px}.project-peek .project-toggle{grid-column:1/-1;justify-self:stretch;margin-top:2px}.project-peek h3{font-size:1.3rem}}
+@container (min-width:560px){.project-peek{grid-template-columns:96px minmax(0,1fr) auto}.project-peek img{width:96px;height:96px}.project-peek .project-toggle{grid-column:auto;margin-top:0}}
+@container (max-width:559px){.project-peek{grid-template-columns:78px minmax(0,1fr)}.project-peek img{width:78px;height:78px}.project-peek .project-toggle{grid-column:2;justify-self:start}}
+@container (max-width:420px){.project-peek{grid-template-columns:64px minmax(0,1fr);padding:18px}.project-peek img{width:64px;height:64px}.project-peek .project-toggle{grid-column:1/-1;justify-self:stretch}}
+.js-ready #realisations .filters{display:none}
+.catalog-hint{margin:28px 0 0;color:var(--muted);font-size:1rem}
+.js-ready #realisations .work-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+.js-ready #realisations .work-grid .project,.js-ready #realisations .work-grid .p-lead,.js-ready #realisations .work-grid .p-side{grid-column:span 1}
+.js-ready #realisations .project{border-radius:22px;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.js-ready #realisations .project:hover{transform:translateY(-4px)}
+.js-ready #realisations .project-peek{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;min-height:250px;padding:24px 18px;text-align:center;border:0;background:linear-gradient(180deg,#fff 0%,#f5f8f9 100%);position:relative}
+.js-ready #realisations .project-peek::after{content:'+';position:absolute;right:16px;top:14px;width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-size:20px;line-height:1}
+.js-ready #realisations .project-peek img{width:138px;height:138px;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(23,43,53,.18));animation:catalogFloat 5.5s ease-in-out infinite}
+.js-ready #realisations .project:nth-child(2) .project-peek img{animation-delay:-1.2s}.js-ready #realisations .project:nth-child(3) .project-peek img{animation-delay:-2.4s}.js-ready #realisations .project:nth-child(4) .project-peek img{animation-delay:-3.6s}
+.js-ready #realisations .project-peek h3{font-size:1.22rem;line-height:1.15;letter-spacing:-.02em}
+.js-ready #realisations .project-peek .project-toggle{margin:0;border:0;background:transparent;padding:0;font-size:0;color:var(--gold);line-height:1}
+.js-ready #realisations .project-peek .project-toggle b{font-size:0}
+.js-ready #realisations .project.is-open .project-peek::after{content:'−';background:var(--gold);color:var(--petrol)}
+.js-ready #realisations .project .detail-body{border-top:1px solid var(--line);padding:24px}
+@keyframes catalogFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(max-width:950px){.js-ready #realisations .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.js-ready #realisations .work-grid{grid-template-columns:1fr}.js-ready #realisations .project-peek{min-height:220px}.js-ready #realisations .project-peek img{width:128px;height:128px}}
+@media(prefers-reduced-motion:reduce){.js-ready #realisations .project-peek img{animation:none}.js-ready #realisations .project,.project-peek{transition:none}}
+.js-ready #realisations .project.is-open .detail-body{display:none}
+.project-detail-panel{display:none;margin-top:24px;padding:clamp(24px,4vw,48px);border:1px solid var(--gold);border-radius:24px;background:#172b35;color:#fff;box-shadow:0 18px 38px rgba(23,43,53,.15)}
+.project-detail-panel.is-visible{display:block;animation:detailReveal .28s ease both}
+.project-detail-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:24px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.18)}
+.project-detail-head h3{margin:0;font-size:clamp(1.8rem,4vw,3.2rem);line-height:1.02;color:#fff}
+.project-detail-close{width:38px;height:38px;border:1px solid rgba(255,255,255,.35);border-radius:50%;background:transparent;color:#fff;font-size:24px;cursor:pointer;line-height:1}
+.project-detail-content{max-width:820px}.project-detail-content .meta{margin-top:0}.project-detail-content .cat{color:#f0c47b}.project-detail-content p{color:#d2dfe2;max-width:760px}.project-detail-content .ticks{color:#fff}.project-detail-content .ticks .ic{color:#dda34c}.project-detail-content .btn{margin-top:10px}
+@keyframes detailReveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.project-detail-panel.is-visible{animation:none}}
+.private-note-block{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;margin-top:28px;padding:24px;background:#172b35;color:#fff}.private-note-block>.ic{width:26px;height:26px;color:#dda34c}.private-note-block h3{margin:0 0 6px}.private-note-block p{margin:0;color:#c8d5d9;max-width:680px}.private-note-block .btn{white-space:nowrap}@media(max-width:700px){.private-note-block{grid-template-columns:auto 1fr}.private-note-block .btn{grid-column:1/-1;justify-self:start}}
+.js-ready #solutions .cap{cursor:pointer;position:relative}.js-ready #solutions .cap:after{content:'+';position:absolute;right:22px;top:20px;color:#dda34c;font-size:24px;font-weight:400}.js-ready #solutions .cap.is-open:after{content:'−'}.js-ready #solutions .cap-body p,.js-ready #solutions .cap .chain{display:none}.js-ready #solutions .cap.is-open .cap-body p{display:block}.js-ready #solutions .cap.is-open .chain{display:flex}.js-ready #solutions .cap:focus-visible{outline:3px solid #dda34c;outline-offset:4px}
+ .solutions-tree{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:stretch;margin-top:54px}.tree-canvas{min-height:540px;position:relative;overflow:hidden;border-radius:26px;background:#172b35;box-shadow:0 22px 45px rgba(23,43,53,.16)}.tree-canvas:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(221,163,76,.22) 1px,transparent 1.5px);background-size:24px 24px;opacity:.55}.tree-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;background:#dda34c;color:#172b35;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 18px rgba(221,163,76,.12),0 15px 35px rgba(0,0,0,.24);z-index:2}.tree-core span{font-size:22px;font-weight:800;letter-spacing:.04em}.tree-core small{font-size:10px;letter-spacing:.24em;font-weight:800;margin-top:5px}.tree-line{position:absolute;left:50%;top:50%;width:38%;height:2px;background:linear-gradient(90deg,#dda34c,rgba(221,163,76,.18));transform-origin:left center;z-index:1}.tree-line-a{transform:rotate(-145deg)}.tree-line-b{transform:rotate(-35deg)}.tree-line-c{transform:rotate(35deg)}.tree-line-d{transform:rotate(145deg)}.solution-node{position:absolute;z-index:3;width:190px;min-height:80px;border:1px solid rgba(221,163,76,.55);border-radius:16px;background:rgba(255,255,255,.95);color:#172b35;padding:14px 14px 14px 54px;text-align:left;cursor:pointer;box-shadow:0 9px 18px rgba(0,0,0,.14);font:inherit}.solution-node .ic{position:absolute;left:14px;top:19px;width:25px;height:25px;color:#dda34c}.solution-node-title{display:block;font-size:13px;font-weight:800;line-height:1.15}.solution-node small{display:block;margin-top:7px;font-size:10px;color:#718087;letter-spacing:.15em}.solution-node:hover,.solution-node.is-active{background:#dda34c;border-color:#dda34c;transform:translateY(-3px)}.solution-node:hover .ic,.solution-node.is-active .ic{color:#172b35}.node-a{left:7%;top:12%}.node-b{right:7%;top:12%}.node-c{left:7%;bottom:12%}.node-d{right:7%;bottom:12%}.solution-detail{background:#fff;border:1px solid #dbe3e5;border-radius:26px;padding:38px;display:flex;flex-direction:column;justify-content:center;min-height:540px}.solution-detail-number{font-size:12px;letter-spacing:.16em;color:#dda34c;font-weight:800}.solution-detail h3{font-size:clamp(2rem,4vw,3.8rem);line-height:1.02;letter-spacing:-.055em;margin:20px 0 18px}.solution-detail p{color:#60727a;font-size:18px;line-height:1.65;margin:0;max-width:470px}.solution-detail-chain{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:32px}.solution-detail-chain span{background:#f0f4f5;border:1px solid #d6e0e2;border-radius:999px;padding:9px 13px;font-size:12px;font-weight:800}.solution-detail-chain i{font-style:normal;color:#dda34c;font-weight:800}@media(max-width:850px){.solutions-tree{grid-template-columns:1fr}.tree-canvas{min-height:470px}.solution-detail{min-height:0;padding:30px}.solution-node{width:170px}}@media(max-width:520px){.tree-canvas{min-height:390px}.tree-core{width:112px;height:112px}.tree-core span{font-size:17px}.solution-node{width:142px;min-height:68px;padding:11px 9px 11px 43px}.solution-node .ic{left:11px;top:16px;width:21px;height:21px}.solution-node-title{font-size:11px}.node-a,.node-c{left:4%}.node-b,.node-d{right:4%}.solution-detail h3{font-size:2rem}.solution-detail p{font-size:16px}}
+/* Identité BINOVA au centre de l’arbre */
+.tree-core{width:132px;height:132px;border-radius:50%;background:#fff;padding:12px;box-shadow:0 0 0 12px rgba(221,163,76,.16),0 15px 35px rgba(0,0,0,.24)}
+.tree-core img{display:block;width:100%;height:100%;object-fit:contain;border-radius:50%}
+@media(max-width:520px){.tree-core{width:104px;height:104px;padding:9px}}
+</style>
 </head>
 <body>
 
@@ -31,6 +438,7 @@
     <symbol id="i-product" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M3 8.5h18"/><path d="M8 21h8"/><path d="M12 17v4"/><path d="m9.5 12.5-1.5 1.2 1.5 1.2"/><path d="m14.5 12.5 1.5 1.2-1.5 1.2"/></g></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></g></symbol>
   </defs>
 </svg>
 
@@ -39,7 +447,7 @@
 <!-- ================= EN-TÊTE ================= -->
 <header class="site-header" id="top">
   <div class="header-inner">
-    <a class="brand" href="#accueil" data-i18n-attr="aria-label=brand_home" aria-label="BINOVA SYSTEMS — accueil">
+    <a class="brand" href="#accueil" aria-label="BINOVA SYSTEMS — accueil" data-i18n-attr="aria-label=brand_home">
       <span class="logo-crop">
         <picture>
           <source type="image/avif" srcset="assets/binova-logo-600.avif 1x, assets/binova-logo-1200.avif 2x">
@@ -62,40 +470,45 @@
         <button type="button" data-lang="fr" aria-pressed="true" lang="fr" title="Français">FR</button>
         <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
       </div>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n-attr="aria-label=menu_open" aria-label="Ouvrir le menu">
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu" data-i18n-attr="aria-label=menu_open">
         <svg class="ic ic-open" aria-hidden="true"><use href="#i-menu"/></svg>
         <svg class="ic ic-close" aria-hidden="true"><use href="#i-close"/></svg>
       </button>
     </div>
   </div>
+  <span class="progress" aria-hidden="true"></span>
 </header>
 
 <main id="contenu">
 
 <!-- ================= ACCUEIL ================= -->
 <section class="hero" id="accueil" aria-labelledby="hero-title">
-  <div class="hero-grid-bg" aria-hidden="true"></div>
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <h1 id="hero-title" data-i18n="hero_title">Les problèmes méritent mieux que des solutions ordinaires.</h1>
-      <p class="lede" data-i18n="hero_lede">Nous transformons les besoins opérationnels en systèmes numériques conçus pour simplifier le travail, structurer les données et améliorer les performances.</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="#solutions"><span data-i18n="hero_cta1">Découvrir nos solutions</span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <p class="pill reveal"><span>Ideas into systems. Systems into impact.</span></p>
+      <h1 id="hero-title" class="reveal" style="--d:.08s" data-i18n="hero_title" data-html>Les problèmes méritent <em>mieux que des solutions ordinaires.</em></h1>
+      <p class="lede reveal" style="--d:.16s" data-i18n="hero_lede">Nous transformons les besoins opérationnels en systèmes numériques conçus pour simplifier le travail, structurer les données et améliorer les performances.</p>
+      <div class="actions reveal" style="--d:.24s">
+        <a class="btn btn-gold" href="#solutions"><span data-i18n="hero_cta1">Découvrir nos solutions</span><svg class="ic ic-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-line-light" href="#contact" data-i18n="hero_cta2">Parlons de votre projet</a>
       </div>
-      <p class="signature"><span>Ideas into systems.</span> <span>Systems into impact.</span></p>
-      <p class="audience" data-i18n="hero_audience">Pour les entreprises, institutions, établissements scolaires, organisations, associations, agences, entrepreneurs et particuliers ayant un besoin numérique concret.</p>
+      <p class="audience reveal" style="--d:.32s" data-i18n="hero_audience">Pour les entreprises, institutions, établissements scolaires, organisations, associations, agences, entrepreneurs et particuliers ayant un besoin numérique concret.</p>
     </div>
 
-    <figure class="sysmap" aria-labelledby="sysmap-cap">
-      <svg class="sysmap-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-        <path class="flow" d="M50 50 H24 V27"/>
-        <path class="flow" d="M50 50 H76 V27"/>
-        <path class="flow" d="M50 50 H24 V73"/>
-        <path class="flow" d="M50 50 H76 V73"/>
+    <figure class="sysmap reveal" style="--d:.2s" aria-labelledby="sysmap-cap">
+      <span class="sysmap-glow" aria-hidden="true"></span>
+      <svg class="sysmap-lines" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+        <g class="rails">
+          <path class="rail" d="M50 50H32Q21 50 21 39V30"/><path class="rail" d="M50 50H68Q79 50 79 39V30"/>
+          <path class="rail" d="M50 50H32Q21 50 21 61V70"/><path class="rail" d="M50 50H68Q79 50 79 61V70"/>
+        </g>
+        <g class="flows">
+          <path class="flow" d="M50 50H32Q21 50 21 39V30"/><path class="flow" d="M50 50H68Q79 50 79 39V30"/>
+          <path class="flow" d="M50 50H32Q21 50 21 61V70"/><path class="flow" d="M50 50H68Q79 50 79 61V70"/>
+        </g>
       </svg>
 
-      <div class="node-core">
+      <div class="core">
         <span class="logo-crop">
           <picture>
             <source type="image/avif" srcset="assets/binova-logo-600.avif 1x, assets/binova-logo-1200.avif 2x">
@@ -104,108 +517,100 @@
         </span>
       </div>
 
-      <a class="node node-tl" href="#elimu" data-i18n-attr="aria-label=node_elimu">
+      <a class="tile t-tl" href="#elimu" data-goto="elimu" aria-label="ELIMU — voir le projet" data-i18n-attr="aria-label=node_elimu">
         <picture>
           <source type="image/avif" srcset="assets/binova-elimu-256.avif 1x, assets/binova-elimu-512.avif 2x">
           <img src="assets/binova-elimu-256.webp" srcset="assets/binova-elimu-256.webp 1x, assets/binova-elimu-512.webp 2x" width="256" height="256" alt="Icône du logiciel ELIMU" data-i18n-attr="alt=alt_elimu" decoding="async">
         </picture>
-        <span class="node-label"><b>ELIMU</b><i data-i18n="chip_online">En ligne</i></span>
+        <span class="tile-label"><b>ELIMU</b><i data-i18n="chip_online">En ligne</i></span>
       </a>
-      <a class="node node-tr" href="#extractor" data-i18n-attr="aria-label=node_extractor">
+      <a class="tile t-tr" href="#extractor" data-goto="extractor" aria-label="EXTRACTOR — voir le projet" data-i18n-attr="aria-label=node_extractor">
         <picture>
           <source type="image/avif" srcset="assets/binova-extractor-256.avif 1x, assets/binova-extractor-512.avif 2x">
           <img src="assets/binova-extractor-256.webp" srcset="assets/binova-extractor-256.webp 1x, assets/binova-extractor-512.webp 2x" width="256" height="256" alt="Icône de la solution EXTRACTOR" data-i18n-attr="alt=alt_extractor" decoding="async">
         </picture>
-        <span class="node-label"><b>EXTRACTOR</b><i class="is-private" data-i18n="chip_private">Privé</i></span>
+        <span class="tile-label"><b>EXTRACTOR</b><i class="is-private" data-i18n="chip_private">Privé</i></span>
       </a>
-      <a class="node node-bl" href="#mve" data-i18n-attr="aria-label=node_mve">
+      <a class="tile t-bl" href="#mve" data-goto="mve" aria-label="MVE — voir le projet" data-i18n-attr="aria-label=node_mve">
         <picture>
           <source type="image/avif" srcset="assets/binova-mve-256.avif 1x, assets/binova-mve-512.avif 2x">
           <img src="assets/binova-mve-256.webp" srcset="assets/binova-mve-256.webp 1x, assets/binova-mve-512.webp 2x" width="256" height="256" alt="Emblème de la solution MVE" data-i18n-attr="alt=alt_mve" decoding="async">
         </picture>
-        <span class="node-label"><b>MVE</b><i class="is-private" data-i18n="chip_private">Privé</i></span>
+        <span class="tile-label"><b>MVE</b><i class="is-private" data-i18n="chip_private">Privé</i></span>
       </a>
-      <a class="node node-br" href="#poissonnerie" data-i18n-attr="aria-label=node_pe">
+      <a class="tile t-br" href="#poissonnerie" data-goto="poissonnerie" aria-label="Poissonnerie de l’Est — voir le projet" data-i18n-attr="aria-label=node_pe">
         <picture>
           <source type="image/avif" srcset="assets/binova-poissonnerie-est-256.avif 1x, assets/binova-poissonnerie-est-512.avif 2x">
           <img src="assets/binova-poissonnerie-est-256.webp" srcset="assets/binova-poissonnerie-est-256.webp 1x, assets/binova-poissonnerie-est-512.webp 2x" width="256" height="256" alt="Logo de la Poissonnerie de l’Est" data-i18n-attr="alt=alt_pe" decoding="async">
         </picture>
-        <span class="node-label"><b>Poissonnerie de l’Est</b><i data-i18n="chip_online">En ligne</i></span>
+        <span class="tile-label"><b>Poissonnerie de l’Est</b><i data-i18n="chip_online">En ligne</i></span>
       </a>
       <figcaption id="sysmap-cap" class="sr-only" data-i18n="sysmap_cap">Schéma : BINOVA SYSTEMS au centre, relié à ses quatre réalisations, ELIMU, EXTRACTOR, MVE et Poissonnerie de l’Est.</figcaption>
     </figure>
   </div>
+</section>
 
+<div class="facts-wrap">
   <div class="wrap">
-    <dl class="facts">
-      <div><dt data-i18n="fact1_t">Réalisations présentées</dt><dd>4</dd></div>
-      <div><dt data-i18n="fact2_t">Accessibles en ligne</dt><dd>2</dd></div>
-      <div><dt data-i18n="fact3_t">Solutions privées</dt><dd>2</dd></div>
+    <dl class="facts reveal">
+      <div><dt data-i18n="fact1_t">Réalisations présentées</dt><dd class="count" data-to="4">4</dd></div>
+      <div><dt data-i18n="fact2_t">Accessibles en ligne</dt><dd class="count" data-to="2">2</dd></div>
+      <div><dt data-i18n="fact3_t">Solutions privées</dt><dd class="private-count" data-i18n="fact3_v">Plusieurs</dd></div>
     </dl>
   </div>
-</section>
+</div>
 
 <!-- ================= SOLUTIONS ================= -->
 <section class="section tone-soft" id="solutions" aria-labelledby="sol-title">
-  <div class="wrap split">
-    <div class="section-head sticky">
-      <h2 id="sol-title" data-i18n="sol_title">Ce que BINOVA conçoit</h2>
-      <p data-i18n="sol_intro">BINOVA SYSTEMS transforme des besoins opérationnels réels en outils numériques simples, structurés et utiles.</p>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="nav_solutions">Solutions</span>
+        <h2 id="sol-title" data-i18n="sol_title">Ce que BINOVA conçoit</h2>
+      </div>
+      <p class="reveal" style="--d:.1s" data-i18n="sol_intro">BINOVA SYSTEMS transforme des besoins opérationnels réels en outils numériques simples, structurés et utiles.</p>
     </div>
 
-    <ol class="caps">
-      <li class="cap">
-        <span class="cap-ic"><svg class="ic" aria-hidden="true"><use href="#i-sys"/></svg></span>
-        <div class="cap-body">
-          <h3 data-i18n="cap1_t">Conception de systèmes</h3>
-          <p data-i18n="cap1_d">Nous concevons des outils adaptés aux rôles, aux flux de travail et aux décisions réelles d’une organisation.</p>
-        </div>
-        <ul class="chain" aria-hidden="true"><li data-i18n="cap1_a">Rôles</li><li data-i18n="cap1_b">Flux</li><li data-i18n="cap1_c">Décisions</li></ul>
-      </li>
-      <li class="cap">
-        <span class="cap-ic"><svg class="ic" aria-hidden="true"><use href="#i-auto"/></svg></span>
-        <div class="cap-body">
-          <h3 data-i18n="cap2_t">Automatisation</h3>
-          <p data-i18n="cap2_d">Nous réduisons les tâches répétitives et organisons les opérations afin de limiter les erreurs et les pertes de temps.</p>
-        </div>
-        <ul class="chain" aria-hidden="true"><li data-i18n="cap2_a">Tâche répétée</li><li data-i18n="cap2_b">Règle claire</li><li data-i18n="cap2_c">Moins d’erreurs</li></ul>
-      </li>
-      <li class="cap">
-        <span class="cap-ic"><svg class="ic" aria-hidden="true"><use href="#i-data"/></svg></span>
-        <div class="cap-body">
-          <h3 data-i18n="cap3_t">Données et rapports</h3>
-          <p data-i18n="cap3_d">Nous structurons les données pour faciliter le suivi, l’analyse et la production de rapports utiles.</p>
-        </div>
-        <ul class="chain" aria-hidden="true"><li data-i18n="cap3_a">Données</li><li data-i18n="cap3_b">Structure</li><li data-i18n="cap3_c">Rapports</li></ul>
-      </li>
-      <li class="cap">
-        <span class="cap-ic"><svg class="ic" aria-hidden="true"><use href="#i-product"/></svg></span>
-        <div class="cap-body">
-          <h3 data-i18n="cap4_t">Produits numériques</h3>
-          <p data-i18n="cap4_d">Nous créons des logiciels, portails, outils internes et expériences numériques adaptés à chaque contexte.</p>
-        </div>
-        <ul class="chain" aria-hidden="true"><li data-i18n="cap4_a">Logiciels</li><li data-i18n="cap4_b">Portails</li><li data-i18n="cap4_c">Outils internes</li></ul>
-      </li>
-    </ol>
+    <div class="solutions-tree reveal" aria-label="Les quatre domaines de solutions BINOVA">
+      <div class="tree-canvas">
+        <div class="tree-line tree-line-a"></div><div class="tree-line tree-line-b"></div><div class="tree-line tree-line-c"></div><div class="tree-line tree-line-d"></div>
+        <div class="tree-core"><img src="assets/logo.jpg" alt="Symbole BINOVA"></div>
+        <button class="solution-node node-a" type="button" data-solution="1"><svg class="ic" aria-hidden="true"><use href="#i-sys"/></svg><span class="solution-node-title">Conception de systèmes</span><small>01</small></button>
+        <button class="solution-node node-b" type="button" data-solution="2"><svg class="ic" aria-hidden="true"><use href="#i-auto"/></svg><span class="solution-node-title">Automatisation</span><small>02</small></button>
+        <button class="solution-node node-c" type="button" data-solution="3"><svg class="ic" aria-hidden="true"><use href="#i-data"/></svg><span class="solution-node-title">Données et rapports</span><small>03</small></button>
+        <button class="solution-node node-d" type="button" data-solution="4"><svg class="ic" aria-hidden="true"><use href="#i-product"/></svg><span class="solution-node-title">Produits numériques</span><small>04</small></button>
+      </div>
+      <article class="solution-detail" aria-live="polite"><div class="solution-detail-number" id="solution-detail-number">01</div><h3 id="solution-detail-title">Conception de systèmes</h3><p id="solution-detail-text">Nous concevons des outils adaptés aux rôles, aux flux de travail et aux décisions réelles d’une organisation.</p><div class="solution-detail-chain" id="solution-detail-chain"><span>Rôles</span><i>→</i><span>Flux</span><i>→</i><span>Décisions</span></div></article>
+    </div>
   </div>
 </section>
 
 <!-- ================= RÉALISATIONS ================= -->
 <section class="section" id="realisations" aria-labelledby="work-title">
   <div class="wrap">
-    <div class="section-head wide">
-      <h2 id="work-title" data-i18n="work_title">Réalisations et produits</h2>
-      <p data-i18n="work_intro">Deux projets sont accessibles publiquement. Deux solutions sont réservées aux organisations concernées : elles sont présentées sans capture d’écran ni donnée confidentielle.</p>
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="nav_work">Réalisations</span>
+        <h2 id="work-title" data-i18n="work_title">Réalisations et produits</h2>
+      </div>
+      <p class="reveal" style="--d:.1s" data-i18n="work_intro">Deux projets sont accessibles publiquement. D’autres solutions sont réservées aux organisations concernées et ne sont pas détaillées pour protéger leur fonctionnement interne.</p>
     </div>
 
-    <h3 class="group-title"><span class="dot dot-gold"></span><span data-i18n="grp_public">Accessibles en ligne</span></h3>
-    <div class="public-grid">
+    <p class="catalog-hint reveal" data-i18n="work_hint">Cliquez sur une icône pour découvrir le produit.</p>
 
-      <article class="project project-lead" id="elimu" aria-labelledby="elimu-t">
+    <div class="filters reveal" role="group" aria-label="Filtrer les réalisations" data-i18n-attr="aria-label=filter_label">
+      <button type="button" data-filter="all" aria-pressed="true" data-i18n="filter_all">Tout</button>
+      <button type="button" data-filter="online" aria-pressed="false" data-i18n="grp_public">Accessibles en ligne</button>
+      <button type="button" data-filter="private" aria-pressed="false" data-i18n="grp_private">Solutions privées pour entreprises</button>
+    </div>
+
+    <div class="work-grid">
+
+      <article class="project p-lead reveal" id="elimu" data-status="online" aria-labelledby="elimu-t">
         <div class="project-visual">
           <picture>
-            <source type="image/avif" srcset="assets/binova-elimu-256.avif 256w, assets/binova-elimu-512.avif 512w" sizes="(max-width: 700px) 120px, 176px">
-            <img src="assets/binova-elimu-256.webp" srcset="assets/binova-elimu-256.webp 256w, assets/binova-elimu-512.webp 512w" sizes="(max-width: 700px) 120px, 176px" width="512" height="512" alt="Icône du logiciel ELIMU" data-i18n-attr="alt=alt_elimu" loading="lazy" decoding="async">
+            <source type="image/avif" srcset="assets/binova-elimu-256.avif 256w, assets/binova-elimu-512.avif 512w" sizes="170px">
+            <img src="assets/binova-elimu-256.webp" srcset="assets/binova-elimu-256.webp 256w, assets/binova-elimu-512.webp 512w" sizes="170px" width="512" height="512" alt="Icône du logiciel ELIMU" data-i18n-attr="alt=alt_elimu" loading="lazy" decoding="async">
           </picture>
         </div>
         <div class="project-body">
@@ -213,21 +618,21 @@
           <h4 id="elimu-t">ELIMU</h4>
           <p data-i18n="desc_elimu">ELIMU est un logiciel de gestion scolaire et financière conçu pour structurer les opérations d’un établissement. Le projet repose sur une logique de fonctionnement locale : il permet d’organiser les informations scolaires, administratives et financières.</p>
           <ul class="ticks">
-            <li data-i18n="elimu_1">Logiciel local et base de données locale</li>
-            <li data-i18n="elimu_2">Import et export Excel</li>
-            <li data-i18n="elimu_3">Sauvegardes</li>
-            <li data-i18n="elimu_4">Échanges structurés avec Google Sheets pour les données publiées</li>
-            <li data-i18n="elimu_5">Portails complémentaires lorsque cela est nécessaire</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="elimu_1">Logiciel local et base de données locale</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="elimu_2">Import et export Excel</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="elimu_3">Sauvegardes</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="elimu_4">Données structurées pour le suivi des opérations</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="elimu_5">Portails complémentaires lorsque cela est nécessaire</span></li>
           </ul>
           <a class="btn btn-dark" href="https://elimumanagement.vercel.app" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_open_elimu">Ouvrir ELIMU</span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
         </div>
       </article>
 
-      <article class="project" id="poissonnerie" aria-labelledby="pe-t">
+      <article class="project p-side reveal" style="--d:.08s" id="poissonnerie" data-status="online" aria-labelledby="pe-t">
         <div class="project-visual">
           <picture>
-            <source type="image/avif" srcset="assets/binova-poissonnerie-est-256.avif 256w, assets/binova-poissonnerie-est-512.avif 512w" sizes="(max-width: 700px) 120px, 176px">
-            <img src="assets/binova-poissonnerie-est-256.webp" srcset="assets/binova-poissonnerie-est-256.webp 256w, assets/binova-poissonnerie-est-512.webp 512w" sizes="(max-width: 700px) 120px, 176px" width="512" height="512" alt="Logo de la Poissonnerie de l’Est" data-i18n-attr="alt=alt_pe" loading="lazy" decoding="async">
+            <source type="image/avif" srcset="assets/binova-poissonnerie-est-256.avif 256w, assets/binova-poissonnerie-est-512.avif 512w" sizes="170px">
+            <img src="assets/binova-poissonnerie-est-256.webp" srcset="assets/binova-poissonnerie-est-256.webp 256w, assets/binova-poissonnerie-est-512.webp 512w" sizes="170px" width="512" height="512" alt="Logo de la Poissonnerie de l’Est" data-i18n-attr="alt=alt_pe" loading="lazy" decoding="async">
           </picture>
         </div>
         <div class="project-body">
@@ -235,98 +640,112 @@
           <h4 id="pe-t">Poissonnerie de l’Est</h4>
           <p data-i18n="desc_pe">Un site vitrine de commande conçu pour présenter l’offre et faciliter la prise de commande.</p>
           <ul class="ticks">
-            <li data-i18n="pe_1">Identité visuelle et logo</li>
-            <li data-i18n="pe_2">Mise en avant de l’offre</li>
-            <li data-i18n="pe_3">Accès à la commande</li>
-            <li data-i18n="pe_4">Consultation confortable sur smartphone</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pe_1">Identité visuelle et logo</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pe_2">Mise en avant de l’offre</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pe_3">Accès à la commande</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="pe_4">Consultation confortable sur smartphone</span></li>
           </ul>
           <a class="btn btn-dark" href="https://www.poissonnerie-est.com" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_open_pe">Visiter le site</span><svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
         </div>
       </article>
-    </div>
 
-    <h3 class="group-title"><span class="dot dot-lock"></span><span data-i18n="grp_private">Solutions privées pour entreprises</span></h3>
-    <div class="private-grid">
-
-      <article class="project project-private" id="extractor" aria-labelledby="ex-t">
-        <div class="project-visual">
-          <picture>
-            <source type="image/avif" srcset="assets/binova-extractor-256.avif 256w, assets/binova-extractor-512.avif 512w" sizes="(max-width: 700px) 96px, 128px">
-            <img src="assets/binova-extractor-256.webp" srcset="assets/binova-extractor-256.webp 256w, assets/binova-extractor-512.webp 512w" sizes="(max-width: 700px) 96px, 128px" width="512" height="512" alt="Icône de la solution EXTRACTOR" data-i18n-attr="alt=alt_extractor" loading="lazy" decoding="async">
-          </picture>
-        </div>
+      <article class="project project-private reveal" id="extractor" data-status="private" aria-labelledby="ex-t">
         <div class="project-body">
-          <p class="meta"><span class="chip chip-private"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="status_private">Solution privée pour entreprises</span></span></p>
-          <h4 id="ex-t">EXTRACTOR</h4>
+          <div class="private-head">
+            <span class="ico">
+              <picture>
+                <source type="image/avif" srcset="assets/binova-extractor-256.avif 256w, assets/binova-extractor-512.avif 512w" sizes="70px">
+                <img src="assets/binova-extractor-256.webp" srcset="assets/binova-extractor-256.webp 256w, assets/binova-extractor-512.webp 512w" sizes="70px" width="512" height="512" alt="Icône de la solution EXTRACTOR" data-i18n-attr="alt=alt_extractor" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <div>
+              <p class="meta"><span class="chip chip-private"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="status_private">Solution privée pour entreprises</span></span></p>
+              <h4 id="ex-t">EXTRACTOR</h4>
+            </div>
+          </div>
           <p class="cat" data-i18n="cat_ex">Traitement de données et automatisation</p>
           <p data-i18n="desc_ex">Application locale destinée au traitement de déclarations et de documents structurés. Solution privée conçue pour les organisations qui souhaitent structurer le traitement documentaire et la production de rapports.</p>
           <ul class="ticks">
-            <li data-i18n="ex_1">Extraction de données depuis des déclarations</li>
-            <li data-i18n="ex_2">Traitement de fichiers PDF et XML</li>
-            <li data-i18n="ex_3">Génération de rapports, export Excel et PDF</li>
-            <li data-i18n="ex_4">Rapport financier optionnel</li>
-            <li data-i18n="ex_5">Fonctionnement local, outils complémentaires privés</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="ex_1">Extraction de données depuis des déclarations</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="ex_2">Traitement de fichiers PDF et XML</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="ex_3">Génération de rapports, export Excel et PDF</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="ex_4">Rapport financier optionnel</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="ex_5">Fonctionnement local, outils complémentaires privés</span></li>
           </ul>
           <a class="btn btn-gold" data-wa="extractor" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20une%20pr%C3%A9sentation%20de%20la%20solution%20EXTRACTOR." target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="btn_demo">Demander une présentation</span><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
         </div>
       </article>
 
-      <article class="project project-private" id="mve" aria-labelledby="mve-t">
-        <div class="project-visual">
-          <picture>
-            <source type="image/avif" srcset="assets/binova-mve-256.avif 256w, assets/binova-mve-512.avif 512w" sizes="(max-width: 700px) 96px, 128px">
-            <img src="assets/binova-mve-256.webp" srcset="assets/binova-mve-256.webp 256w, assets/binova-mve-512.webp 512w" sizes="(max-width: 700px) 96px, 128px" width="512" height="512" alt="Emblème de la solution MVE" data-i18n-attr="alt=alt_mve" loading="lazy" decoding="async">
-          </picture>
-        </div>
+      <article class="project project-private reveal" style="--d:.08s" id="mve" data-status="private" aria-labelledby="mve-t">
         <div class="project-body">
-          <p class="meta"><span class="chip chip-private"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="status_private">Solution privée pour entreprises</span></span></p>
-          <h4 id="mve-t">MVE</h4>
+          <div class="private-head">
+            <span class="ico">
+              <picture>
+                <source type="image/avif" srcset="assets/binova-mve-256.avif 256w, assets/binova-mve-512.avif 512w" sizes="70px">
+                <img src="assets/binova-mve-256.webp" srcset="assets/binova-mve-256.webp 256w, assets/binova-mve-512.webp 512w" sizes="70px" width="512" height="512" alt="Emblème de la solution MVE" data-i18n-attr="alt=alt_mve" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <div>
+              <p class="meta"><span class="chip chip-private"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="status_private">Solution privée pour entreprises</span></span></p>
+              <h4 id="mve-t">MVE</h4>
+            </div>
+          </div>
           <p class="cat" data-i18n="cat_mve">Collecte et structuration de données</p>
           <p data-i18n="desc_mve">Solution privée de collecte et de structuration des données de terrain pour les organisations qui ont besoin d’une information plus claire et mieux organisée.</p>
           <ul class="ticks">
-            <li data-i18n="mve_1">Collecte de données</li>
-            <li data-i18n="mve_2">Structuration et organisation des informations de terrain</li>
-            <li data-i18n="mve_3">Préparation des données pour l’analyse ou les rapports</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="mve_1">Collecte de données</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="mve_2">Structuration et organisation des informations de terrain</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="mve_3">Préparation des données pour l’analyse ou les rapports</span></li>
           </ul>
           <a class="btn btn-gold" data-wa="mve" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20une%20pr%C3%A9sentation%20de%20la%20solution%20MVE." target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="btn_demo">Demander une présentation</span><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
         </div>
       </article>
     </div>
+    <article class="project-detail-panel" id="project-detail-panel" aria-live="polite" hidden></article>
+    <aside class="private-note-block reveal">
+      <svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>
+      <div><h3 data-i18n="private_more_title">D’autres solutions privées</h3><p data-i18n="private_more_text">BINOVA a également mis en place d’autres outils dans plusieurs domaines. Ils restent confidentiels car ils sont intégrés au fonctionnement interne de leurs organisations.</p></div>
+      <a class="btn btn-gold" href="#contact" data-i18n="private_more_cta">Parler d’un besoin similaire</a>
+    </aside>
   </div>
 </section>
 
 <!-- ================= APPROCHE ================= -->
-<section class="section tone-dark" id="approche" aria-labelledby="app-title">
+<section class="section dark" id="approche" aria-labelledby="app-title">
   <div class="wrap">
-    <div class="section-head wide">
-      <h2 id="app-title" data-i18n="app_title">Une démarche qui part du terrain</h2>
-      <p data-i18n="app_intro">Un système utile commence par la compréhension du travail réel. BINOVA suit un chemin simple, du constat à l’accompagnement.</p>
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="nav_approach">Approche</span>
+        <h2 id="app-title" data-i18n="app_title">Une démarche qui part du terrain</h2>
+      </div>
+      <p class="reveal" style="--d:.1s" data-i18n="app_intro">Un système utile commence par la compréhension du travail réel. BINOVA suit un chemin simple, du constat à l’accompagnement.</p>
     </div>
 
-    <ol class="steps">
-      <li>
-        <span class="step-n" aria-hidden="true">1</span>
-        <h3 data-i18n="step1_t">Observer</h3>
-        <p data-i18n="step1_d">Comprendre les opérations réelles, les rôles et la manière dont l’information circule.</p>
-      </li>
-      <li>
-        <span class="step-n" aria-hidden="true">2</span>
-        <h3 data-i18n="step2_t">Identifier</h3>
-        <p data-i18n="step2_d">Repérer les blocages : tâches répétitives, données dispersées, rapports difficiles à produire.</p>
-      </li>
-      <li>
-        <span class="step-n" aria-hidden="true">3</span>
-        <h3 data-i18n="step3_t">Concevoir</h3>
-        <p data-i18n="step3_d">Construire un système adapté au contexte et simple à utiliser.</p>
-      </li>
-      <li>
-        <span class="step-n" aria-hidden="true">4</span>
-        <h3 data-i18n="step4_t">Accompagner</h3>
-        <p data-i18n="step4_d">Suivre le projet numérique avec l’organisation pour qu’il serve réellement ses opérations.</p>
-      </li>
-    </ol>
+    <div class="app-grid">
+      <ol class="steps">
+        <li class="reveal">
+          <span class="step-n" aria-hidden="true">1</span>
+          <div><h3 data-i18n="step1_t">Observer</h3><p data-i18n="step1_d">Comprendre les opérations réelles, les rôles et la manière dont l’information circule.</p></div>
+        </li>
+        <li class="reveal" style="--d:.07s">
+          <span class="step-n" aria-hidden="true">2</span>
+          <div><h3 data-i18n="step2_t">Identifier</h3><p data-i18n="step2_d">Repérer les blocages : tâches répétitives, données dispersées, rapports difficiles à produire.</p></div>
+        </li>
+        <li class="reveal" style="--d:.14s">
+          <span class="step-n" aria-hidden="true">3</span>
+          <div><h3 data-i18n="step3_t">Concevoir</h3><p data-i18n="step3_d">Construire un système adapté au contexte et simple à utiliser.</p></div>
+        </li>
+        <li class="reveal" style="--d:.21s">
+          <span class="step-n" aria-hidden="true">4</span>
+          <div><h3 data-i18n="step4_t">Accompagner</h3><p data-i18n="step4_d">Suivre le projet numérique avec l’organisation pour qu’il serve réellement ses opérations.</p></div>
+        </li>
+      </ol>
+      <div class="app-visual reveal">
+        <img src="assets/illustrations/binova-approche-processus.svg" width="1200" height="760" alt="Illustration du processus BINOVA en quatre étapes" data-i18n-attr="alt=alt_app_visual" loading="lazy">
+      </div>
+    </div>
 
-    <div class="audience-block">
+    <div class="audience-block reveal">
       <h3 data-i18n="who_t">Pour qui ?</h3>
       <ul class="pills">
         <li data-i18n="who_1">Entreprises</li>
@@ -339,6 +758,7 @@
         <li data-i18n="who_8">Particuliers avec un besoin concret</li>
       </ul>
       <p class="be-new"><b>BINOVA</b> <span data-i18n="be_new">se lit « BE NEW ».</span></p>
+      <p class="be-new-explanation" data-i18n="be_new_explanation">Le monde change. Les façons de travailler doivent évoluer avec lui. BINOVA aide les organisations à actualiser leurs opérations grâce à des systèmes numériques simples, structurés et utiles.</p>
     </div>
   </div>
 </section>
@@ -346,21 +766,22 @@
 <!-- ================= FONDATEUR ================= -->
 <section class="section" id="fondateur" aria-labelledby="fd-title">
   <div class="wrap founder">
-    <div class="founder-photo">
+    <div class="founder-photo reveal">
       <picture>
-        <source type="image/avif" srcset="assets/binova-profil-600.avif 600w, assets/binova-profil-900.avif 900w" sizes="(max-width: 700px) 80vw, 420px">
-        <img src="assets/binova-profil-600.webp" srcset="assets/binova-profil-600.webp 600w, assets/binova-profil-900.webp 900w" sizes="(max-width: 700px) 80vw, 420px" width="600" height="743" alt="Portrait de Shadrack TAWAMO BIN-FATAKI, fondateur de BINOVA SYSTEMS" data-i18n-attr="alt=alt_founder" loading="lazy" decoding="async">
+        <source type="image/avif" srcset="assets/binova-profil-600.avif 600w, assets/binova-profil-900.avif 900w" sizes="(max-width: 960px) 90vw, 440px">
+        <img src="assets/binova-profil-600.webp" srcset="assets/binova-profil-600.webp 600w, assets/binova-profil-900.webp 900w" sizes="(max-width: 960px) 90vw, 440px" width="600" height="743" alt="Portrait de Shadrack TAWAMO BIN-FATAKI, fondateur de BINOVA SYSTEMS" data-i18n-attr="alt=alt_founder" loading="lazy" decoding="async">
       </picture>
     </div>
-    <div class="founder-copy">
+    <div class="founder-copy reveal" style="--d:.1s">
+      <span class="eyebrow" data-i18n="nav_founder">Fondateur</span>
       <h2 id="fd-title">Shadrack TAWAMO <span class="nobr">BIN-FATAKI</span></h2>
       <p class="role">Founder &amp; Systems Designer</p>
-      <p data-i18n="fd_p1">BINOVA SYSTEMS est fondée par Shadrack TAWAMO BIN-FATAKI, avec une conviction simple : la technologie doit clarifier le travail, structurer l’information et aider les personnes à mieux agir.</p>
-      <p data-i18n="fd_p2">Sa démarche commence par l’observation des opérations réelles, l’identification des blocages, puis la conception d’un système adapté au contexte.</p>
+      <p class="quote" data-i18n="fd_p1">BINOVA SYSTEMS est fondée par Shadrack TAWAMO BIN-FATAKI, avec une conviction simple : la technologie doit clarifier le travail, structurer l’information et aider les personnes à mieux agir.</p>
+      <p class="more" data-i18n="fd_p2">Sa démarche commence par l’observation des opérations réelles, l’identification des blocages, puis la conception d’un système adapté au contexte.</p>
       <div class="actions">
-        <a class="btn btn-dark" href="#contact" data-i18n="fd_btn1">Contacter BINOVA</a>
+        <a class="btn btn-dark" href="#contact"><span data-i18n="fd_btn1">Contacter BINOVA</span><svg class="ic ic-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-line-dark founder-home-link" href="#accueil">Retour à l’accueil</a>
         <a class="btn btn-wa" data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="fd_btn2">Écrire sur WhatsApp</span><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
-        <a class="btn btn-line-dark" href="mailto:conctactbinova@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="fd_btn3">Envoyer un e-mail</span></a>
       </div>
     </div>
   </div>
@@ -369,28 +790,28 @@
 <!-- ================= CONTACT ================= -->
 <section class="section tone-soft" id="contact" aria-labelledby="ct-title">
   <div class="wrap contact">
-    <div class="contact-info">
+    <div class="contact-info reveal">
+      <span class="eyebrow" data-i18n="nav_contact">Contact</span>
       <h2 id="ct-title" data-i18n="ct_title">Parlons de votre projet</h2>
       <p data-i18n="ct_intro">Décrivez votre besoin opérationnel. BINOVA vous répond par e-mail ou sur WhatsApp.</p>
 
       <ul class="channels">
         <li>
           <span class="ch-ic"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span>
-          <div><span class="ch-k" data-i18n="ct_email">E-mail</span><a href="mailto:conctactbinova@gmail.com">conctactbinova@gmail.com</a></div>
+          <div><span class="ch-k" data-i18n="ct_email">E-mail</span><a href="mailto:binovasystems@gmail.com">binovasystems@gmail.com</a></div>
         </li>
         <li>
           <span class="ch-ic"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg></span>
-          <div><span class="ch-k">WhatsApp</span><a data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer">+243 977 849 144</a></div>
+          <div><span class="ch-k">WhatsApp</span><a data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer">+243 977 849 144<span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a></div>
         </li>
       </ul>
 
-      <div class="actions">
-        <a class="btn btn-wa" data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="ct_btn_wa">Écrire sur WhatsApp</span><span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a>
-        <a class="btn btn-dark" href="mailto:conctactbinova@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span data-i18n="ct_btn_mail">Envoyer un e-mail</span></a>
+      <div class="contact-visual">
+        <img src="assets/illustrations/binova-contact-connection.svg" width="1200" height="700" alt="Illustration d’une prise de contact avec BINOVA" data-i18n-attr="alt=alt_contact_visual" loading="lazy">
       </div>
     </div>
 
-    <form class="form" id="contact-form" action="mailto:conctactbinova@gmail.com" method="post" enctype="text/plain" novalidate>
+    <form class="form reveal" style="--d:.1s" id="contact-form" action="mailto:binovasystems@gmail.com" method="post" enctype="text/plain" novalidate>
       <h3 data-i18n="form_t">Préparer un message</h3>
       <div class="field">
         <label for="f-name" data-i18n="f_name">Nom</label>
@@ -456,9 +877,8 @@
     <div>
       <h2 class="foot-h" data-i18n="foot_contact">Contact</h2>
       <ul>
-        <li><a href="mailto:conctactbinova@gmail.com">conctactbinova@gmail.com</a></li>
+        <li><a href="mailto:binovasystems@gmail.com">binovasystems@gmail.com</a></li>
         <li><a data-wa="general" href="https://wa.me/243977849144?text=Bonjour%20BINOVA%2C%20je%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20solutions." target="_blank" rel="noopener noreferrer">WhatsApp : +243 977 849 144<span class="sr-only" data-i18n="new_tab">(s’ouvre dans un nouvel onglet)</span></a></li>
-        <li><a href="tel:+243977849144" data-i18n="foot_call">Appeler : +243 977 849 144</a></li>
       </ul>
     </div>
   </div>
@@ -469,6 +889,505 @@
   </div>
 </footer>
 
-<script src="script.js" defer></script>
+<button class="to-top" type="button" aria-label="Retour en haut" data-i18n-attr="aria-label=to_top">
+  <svg class="ic" aria-hidden="true"><use href="#i-up"/></svg>
+</button>
+
+<script>
+(function () {
+  "use strict";
+
+  var EMAIL = "binovasystems@gmail.com"; // adresse officielle, à conserver telle quelle
+  var WA_NUMBER = "243977849144";
+  var STORAGE_KEY = "binova-lang";
+
+  /* ---------- Textes anglais (le français est lu dans le HTML) ---------- */
+  var EN = {
+    meta_desc: "BINOVA SYSTEMS turns real operational needs into simple, structured and useful digital tools: systems, automation, data, reports and digital products.",
+    skip: "Skip to content",
+    brand_home: "BINOVA SYSTEMS — home",
+    nav_label: "Main navigation",
+    nav_home: "Home", nav_solutions: "Solutions", nav_work: "Work & products",
+    nav_approach: "Approach", nav_founder: "Founder", nav_contact: "Contact",
+    lang_label: "Language",
+    menu_open: "Open menu", menu_close: "Close menu",
+
+    hero_title: "Problems deserve <em>better than ordinary solutions.</em>",
+    hero_lede: "We turn operational needs into digital systems designed to simplify work, structure data and improve performance.",
+    hero_cta1: "Discover our solutions",
+    hero_cta2: "Let’s talk about your project",
+    hero_audience: "For companies, institutions, schools, organizations, associations, agencies, entrepreneurs and individuals with a concrete digital need.",
+    node_elimu: "ELIMU — see the project",
+    node_extractor: "EXTRACTOR — see the project",
+    node_mve: "MVE — see the project",
+    node_pe: "Poissonnerie de l’Est — see the project",
+    alt_elimu: "ELIMU software icon",
+    alt_extractor: "EXTRACTOR solution icon",
+    alt_mve: "MVE solution emblem",
+    alt_pe: "Poissonnerie de l’Est logo",
+    chip_online: "Online", chip_private: "Private",
+    sysmap_cap: "Diagram: BINOVA SYSTEMS at the center, linked to its four projects: ELIMU, EXTRACTOR, MVE and Poissonnerie de l’Est.",
+    fact1_t: "Projects presented", fact2_t: "Available online", fact3_t: "Private solutions", fact3_v: "Several",
+
+    sol_title: "What BINOVA designs",
+    sol_intro: "BINOVA SYSTEMS turns real operational needs into simple, structured and useful digital tools.",
+    cap1_t: "Systems design",
+    cap1_d: "We design tools shaped around the roles, workflows and real decisions of an organization.",
+    cap1_a: "Roles", cap1_b: "Workflows", cap1_c: "Decisions",
+    cap2_t: "Automation",
+    cap2_d: "We reduce repetitive tasks and organize operations to limit errors and wasted time.",
+    cap2_a: "Repeated task", cap2_b: "Clear rule", cap2_c: "Fewer errors",
+    cap3_t: "Data & reports",
+    cap3_d: "We structure data to make tracking, analysis and useful reporting easier.",
+    cap3_a: "Data", cap3_b: "Structure", cap3_c: "Reports",
+    cap4_t: "Digital products",
+    cap4_d: "We build software, portals, internal tools and digital experiences suited to each context.",
+    cap4_a: "Software", cap4_b: "Portals", cap4_c: "Internal tools",
+
+    work_title: "Work & products",
+    work_intro: "Two projects are publicly accessible. Other solutions are reserved for the organizations concerned and are not detailed in order to protect their internal operations.",
+    work_hint: "Click an icon to discover the product.",
+    private_more_title: "Other private solutions",
+    private_more_text: "BINOVA has also implemented other tools in several fields. They remain confidential because they are integrated into the internal operations of their organizations.",
+    private_more_cta: "Discuss a similar need",
+    grp_public: "Available online",
+    grp_private: "Private solutions for businesses",
+    new_tab: "(opens in a new tab)",
+    status_elimu: "Product available online",
+    cat_elimu: "Digital product",
+    desc_elimu: "ELIMU is a school and financial management software designed to structure a school’s operations. The project is built on local operation: it helps organize academic, administrative and financial information.",
+    elimu_1: "Local software and local database",
+    elimu_2: "Excel import and export",
+    elimu_3: "Backups",
+    elimu_4: "Structured data for operational follow-up",
+    elimu_5: "Complementary portals when needed",
+    btn_open_elimu: "Open ELIMU",
+    status_pe: "Project available online",
+    cat_pe: "Showcase and ordering website",
+    desc_pe: "A showcase ordering website designed to present the offer and make placing an order easier.",
+    pe_1: "Visual identity and logo",
+    pe_2: "Highlighting the offer",
+    pe_3: "Access to ordering",
+    pe_4: "Comfortable browsing on smartphones",
+    btn_open_pe: "Visit the website",
+    status_private: "Private solution for businesses",
+    cat_ex: "Data processing and automation",
+    desc_ex: "A local application for processing declarations and structured documents. A private solution for organizations that want to structure document processing and report production.",
+    ex_1: "Data extraction from declarations",
+    ex_2: "PDF and XML file processing",
+    ex_3: "Report generation, Excel and PDF export",
+    ex_4: "Optional financial report",
+    ex_5: "Local operation, private complementary tools",
+    btn_demo: "Request a presentation",
+    cat_mve: "Data collection and structuring",
+    desc_mve: "A private solution for collecting and structuring field data, for organizations that need clearer, better organized information.",
+    mve_1: "Data collection",
+    mve_2: "Structuring and organizing field information",
+    mve_3: "Preparing data for analysis or reports",
+
+    app_title: "An approach that starts in the field",
+    app_intro: "A useful system starts with understanding the real work. BINOVA follows a simple path, from observation to support.",
+    step1_t: "Observe", step1_d: "Understand real operations, roles and how information flows.",
+    step2_t: "Identify", step2_d: "Spot the blockers: repetitive tasks, scattered data, reports that are hard to produce.",
+    step3_t: "Design", step3_d: "Build a system suited to the context and simple to use.",
+    step4_t: "Support", step4_d: "Follow the digital project alongside the organization so it truly serves its operations.",
+    who_t: "Who is it for?",
+    who_1: "Companies", who_2: "Institutions", who_3: "Schools", who_4: "Organizations",
+    who_5: "Associations", who_6: "Agencies", who_7: "Entrepreneurs", who_8: "Individuals with a concrete need",
+    be_new: "is read as “BE NEW”.",
+    be_new_explanation: "The world is changing. The way we work must evolve with it. BINOVA helps organizations update their operations with simple, structured and useful digital systems.",
+
+    alt_founder: "Portrait of Shadrack TAWAMO BIN-FATAKI, founder of BINOVA SYSTEMS",
+    fd_p1: "BINOVA SYSTEMS was founded by Shadrack TAWAMO BIN-FATAKI, with a simple conviction: technology should clarify work, structure information and help people act better.",
+    fd_p2: "His approach starts with observing real operations, identifying blockers, then designing a system suited to the context.",
+    fd_btn1: "Contact BINOVA", fd_btn2: "Write on WhatsApp", fd_btn3: "Send an e-mail",
+
+    ct_title: "Let’s talk about your project",
+    ct_intro: "Describe your operational need. BINOVA replies by e-mail or on WhatsApp.",
+    ct_email: "E-mail", ct_phone: "Phone",
+    ct_btn_wa: "Write on WhatsApp", ct_btn_mail: "Send an e-mail",
+    form_t: "Prepare a message",
+    f_name: "Name", f_org: "Organization (optional)", f_mail: "Your e-mail", f_msg: "Your need",
+    f_error: "Please enter your name, a valid e-mail and your need.",
+    f_send: "Prepare the e-mail",
+    f_note: "No data is stored on this site: the button opens your e-mail app with the message pre-filled, for you to send yourself.",
+
+    foot_nav: "Footer navigation", foot_nav_t: "Navigation",
+    foot_public: "Public projects",
+    foot_private: "EXTRACTOR and MVE are private solutions, reserved for the organizations concerned.",
+    foot_contact: "Contact",
+    foot_call: "Call: +243 977 849 144",
+    foot_rights: "All rights reserved.",
+    filter_label: "Filter the work", filter_all: "All", to_top: "Back to top",
+    alt_sol_visual: "Abstract illustration of a BINOVA digital system",
+    alt_app_visual: "Illustration of the BINOVA four-step process",
+    alt_contact_visual: "Illustration of getting in touch with BINOVA"
+  };
+
+  var FR_ATTR = {
+    node_elimu: "ELIMU — voir le projet",
+    node_extractor: "EXTRACTOR — voir le projet",
+    node_mve: "MVE — voir le projet",
+    node_pe: "Poissonnerie de l’Est — voir le projet",
+    menu_open: "Ouvrir le menu", menu_close: "Fermer le menu",
+    filter_label: "Filtrer les réalisations", to_top: "Retour en haut",
+    alt_sol_visual: "Illustration abstraite d’un système numérique BINOVA",
+    alt_app_visual: "Illustration du processus BINOVA en quatre étapes",
+    alt_contact_visual: "Illustration d’une prise de contact avec BINOVA"
+  };
+
+  var WA = {
+    fr: {
+      general: "Bonjour BINOVA, je souhaite obtenir des informations concernant vos solutions.",
+      extractor: "Bonjour BINOVA, je souhaite une présentation de la solution EXTRACTOR.",
+      mve: "Bonjour BINOVA, je souhaite une présentation de la solution MVE."
+    },
+    en: {
+      general: "Hello BINOVA, I would like information about your solutions.",
+      extractor: "Hello BINOVA, I would like a presentation of the EXTRACTOR solution.",
+      mve: "Hello BINOVA, I would like a presentation of the MVE solution."
+    }
+  };
+
+  var MAIL = {
+    fr: { subject: "Demande d’information — BINOVA SYSTEMS", name: "Nom", org: "Organisation", email: "E-mail", msg: "Besoin", hello: "Bonjour BINOVA," },
+    en: { subject: "Enquiry — BINOVA SYSTEMS", name: "Name", org: "Organization", email: "E-mail", msg: "Need", hello: "Hello BINOVA," }
+  };
+
+  var root = document.documentElement;
+  var lang = "fr";
+  var frText = {}, frAttr = {};
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function $all(sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); }
+
+  /* ---------- Cache FR ---------- */
+  $all("[data-i18n]").forEach(function (el) {
+    var k = el.getAttribute("data-i18n");
+    if (!(k in frText)) frText[k] = el.hasAttribute("data-html") ? el.innerHTML : el.textContent;
+  });
+  $all("[data-i18n-attr]").forEach(function (el) {
+    el.getAttribute("data-i18n-attr").split(";").forEach(function (pair) {
+      var p = pair.split("="), attr = p[0].trim(), key = p[1].trim();
+      if (FR_ATTR[key]) frAttr[key] = FR_ATTR[key];
+      else if (!(key in frAttr)) frAttr[key] = el.getAttribute(attr);
+    });
+  });
+
+  /* ---------- Langue ---------- */
+  function applyLang(next, persist) {
+    lang = next === "en" ? "en" : "fr";
+    root.setAttribute("lang", lang);
+
+    $all("[data-i18n]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n");
+      var v = lang === "en" ? EN[k] : frText[k];
+      if (typeof v !== "string") return;
+      if (el.hasAttribute("data-html")) el.innerHTML = v; else el.textContent = v;
+    });
+    $all("[data-i18n-attr]").forEach(function (el) {
+      el.getAttribute("data-i18n-attr").split(";").forEach(function (pair) {
+        var p = pair.split("="), attr = p[0].trim(), key = p[1].trim();
+        var v = lang === "en" ? EN[key] : frAttr[key];
+        if (typeof v === "string") el.setAttribute(attr, v);
+      });
+    });
+    $all("[data-lang]").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+    });
+    $all("[data-wa]").forEach(function (a) {
+      a.setAttribute("href", "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(WA[lang][a.getAttribute("data-wa")]));
+    });
+    updateMenuLabel();
+    if (typeof refreshProjectLabels === "function") refreshProjectLabels();
+    if (typeof renderProjectDetail === "function" && activeProject) renderProjectDetail(activeProject);
+    if (typeof refreshSolutionDetail === "function") refreshSolutionDetail();
+    if (persist) { try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* sans conséquence */ } }
+  }
+
+  /* ---------- Menu mobile ---------- */
+  var nav = document.getElementById("site-nav");
+  var menuBtn = document.querySelector(".menu-btn");
+  function updateMenuLabel() {
+    if (!menuBtn) return;
+    var open = menuBtn.getAttribute("aria-expanded") === "true";
+    var key = open ? "menu_close" : "menu_open";
+    menuBtn.setAttribute("aria-label", lang === "en" ? EN[key] : FR_ATTR[key]);
+  }
+  function setMenu(open) {
+    if (!menuBtn || !nav) return;
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    nav.classList.toggle("is-open", open);
+    updateMenuLabel();
+  }
+  if (menuBtn) {
+    menuBtn.addEventListener("click", function () { setMenu(menuBtn.getAttribute("aria-expanded") !== "true"); });
+    nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && menuBtn.getAttribute("aria-expanded") === "true") { setMenu(false); menuBtn.focus(); }
+    });
+    window.addEventListener("resize", function () { if (window.innerWidth > 960) setMenu(false); });
+  }
+
+  $all("[data-lang]").forEach(function (b) {
+    b.addEventListener("click", function () { applyLang(b.getAttribute("data-lang"), true); });
+  });
+
+  /* ---------- Section active ---------- */
+  var links = $all(".nav a[href^='#']"), map = {};
+  links.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
+  if ("IntersectionObserver" in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        links.forEach(function (a) { a.removeAttribute("aria-current"); });
+        var a = map[en.target.id];
+        if (a) a.setAttribute("aria-current", "true");
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) spy.observe(s); });
+  }
+
+  /* ---------- En-tête : ombre, progression, retour en haut ---------- */
+  var header = document.querySelector(".site-header");
+  var bar = document.querySelector(".progress");
+  var toTop = document.querySelector(".to-top");
+  var ticking = false;
+  function onScroll() {
+    var y = window.pageYOffset || 0;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    header.classList.toggle("scrolled", y > 8);
+    bar.style.setProperty("--p", max > 0 ? Math.min(1, y / max).toFixed(4) : 0);
+    toTop.classList.toggle("show", y > 700);
+    ticking = false;
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
+  toTop.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); });
+
+  /* ---------- Apparition au défilement + compteurs ---------- */
+  function countUp(el) {
+    var to = parseInt(el.getAttribute("data-to"), 10);
+    if (reduce || isNaN(to)) { el.textContent = String(to); return; }
+    var t0 = null, dur = 900;
+    el.textContent = "0";
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur);
+      el.textContent = String(Math.round(to * (1 - Math.pow(1 - p, 3))));
+      if (p < 1) window.requestAnimationFrame(step);
+    }
+    window.requestAnimationFrame(step);
+  }
+  var reveals = $all(".reveal");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add("in");
+        $all(".count", en.target).forEach(countUp);
+        io.unobserve(en.target);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  /* ---------- Filtre des réalisations ---------- */
+  var fbtns = $all("[data-filter]"), cards = $all("[data-status]");
+  function setFilter(f) {
+    fbtns.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-filter") === f ? "true" : "false"); });
+    cards.forEach(function (c) {
+      var show = f === "all" || c.getAttribute("data-status") === f;
+      c.hidden = !show;
+      if (show) c.classList.add("in");
+    });
+  }
+  fbtns.forEach(function (b) { b.addEventListener("click", function () { setFilter(b.getAttribute("data-filter")); }); });
+  function ensureVisible(id) {
+    var t = id && document.getElementById(id);
+    if (t && t.hidden) setFilter("all");
+  }
+  $all("[data-goto]").forEach(function (a) { a.addEventListener("click", function () { ensureVisible(a.getAttribute("data-goto")); }); });
+  window.addEventListener("hashchange", function () { ensureVisible(location.hash.slice(1)); });
+
+  /* ---------- Réalisations : catalogue visuel, détails au clic ---------- */
+  document.body.classList.add("js-ready");
+  var activeProject = null;
+  var projectDetailPanel = document.getElementById("project-detail-panel");
+  function closeProjectDetail() {
+    if (!projectDetailPanel) return;
+    projectDetailPanel.classList.remove("is-visible");
+    projectDetailPanel.hidden = true;
+    activeProject = null;
+  }
+  function renderProjectDetail(card) {
+    if (!projectDetailPanel || !card) return;
+    var source = card.querySelector(".project-body");
+    var title = card.querySelector("h4");
+    if (!source || !title) return;
+    var content = source.cloneNode(true);
+    content.removeAttribute("id");
+    content.classList.remove("detail-body");
+    content.querySelectorAll(".private-head, h4").forEach(function (el) { el.remove(); });
+    projectDetailPanel.innerHTML = '<div class="project-detail-head"><h3>' + title.textContent.trim() + '</h3><button class="project-detail-close" type="button" aria-label="Fermer">×</button></div><div class="project-detail-content"></div>';
+    projectDetailPanel.querySelector(".project-detail-content").appendChild(content);
+    projectDetailPanel.querySelector(".project-detail-close").addEventListener("click", function () {
+      card.classList.remove("is-open");
+      var trigger = card.querySelector(".project-peek");
+      if (trigger) { trigger.setAttribute("aria-expanded", "false"); trigger.querySelector("b").textContent = "+"; }
+      closeProjectDetail();
+    });
+    projectDetailPanel.hidden = false;
+    projectDetailPanel.classList.add("is-visible");
+  }
+  function refreshProjectLabels() {
+    $all(".project-toggle-label").forEach(function (label) {
+      var card = label.closest(".project");
+      var open = card && card.classList.contains("is-open");
+      label.textContent = lang === "en" ? (open ? "Hide details" : "View details") : (open ? "Masquer" : "Voir les détails");
+    });
+  }
+  $all("#realisations .project").forEach(function (card) {
+    var body = card.querySelector(".project-body");
+    var title = card.querySelector("h4");
+    var image = card.querySelector(".project-visual img, .private-head img");
+    if (!body || !title || !image) return;
+    body.classList.add("detail-body");
+    body.id = "details-" + card.id;
+    var peek = document.createElement("button");
+    peek.type = "button";
+    peek.className = "project-peek";
+    peek.setAttribute("aria-expanded", "false");
+    peek.setAttribute("aria-controls", body.id);
+    peek.innerHTML = '<img src="' + (image.currentSrc || image.src) + '" alt=""><h3>' + title.textContent.trim() + '</h3><span class="project-toggle"><span class="project-toggle-label">Voir les détails</span> <b aria-hidden="true">+</b></span>';
+    card.insertBefore(peek, card.firstChild);
+    peek.addEventListener("click", function () {
+      $all("#realisations .project.is-open").forEach(function (other) {
+        if (other !== card) {
+          other.classList.remove("is-open");
+          var otherPeek = other.querySelector(".project-peek");
+          if (otherPeek) {
+            otherPeek.setAttribute("aria-expanded", "false");
+            var otherMark = otherPeek.querySelector("b");
+            if (otherMark) otherMark.textContent = "+";
+          }
+        }
+      });
+      var open = card.classList.toggle("is-open");
+      peek.setAttribute("aria-expanded", String(open));
+      peek.querySelector("b").textContent = open ? "−" : "+";
+      if (open) {
+        activeProject = card;
+        renderProjectDetail(card);
+        if (projectDetailPanel) projectDetailPanel.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "nearest" });
+      } else {
+        closeProjectDetail();
+      }
+      refreshProjectLabels();
+    });
+  });
+  refreshProjectLabels();
+
+  /* ---------- Solutions : une capacité à la fois, détails au clic ---------- */
+  $all("#solutions .cap").forEach(function (cap) {
+    cap.setAttribute("tabindex", "0");
+    cap.setAttribute("role", "button");
+    cap.setAttribute("aria-expanded", "false");
+    function toggleCap() {
+      var open = cap.classList.toggle("is-open");
+      cap.setAttribute("aria-expanded", String(open));
+    }
+    cap.addEventListener("click", toggleCap);
+    cap.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); toggleCap(); }
+    });
+  });
+
+  /* ---------- Solutions : arbre interactif ---------- */
+  var activeSolution = "1";
+  var SOLUTION_COPY = {
+    fr: {
+      "1": { title: "Conception de systèmes", text: "Nous concevons des outils adaptés aux rôles, aux flux de travail et aux décisions réelles d’une organisation.", chain: ["Rôles", "Flux", "Décisions"] },
+      "2": { title: "Automatisation", text: "Nous réduisons les tâches répétitives et organisons les opérations afin de limiter les erreurs et les pertes de temps.", chain: ["Tâche répétée", "Règle claire", "Moins d’erreurs"] },
+      "3": { title: "Données et rapports", text: "Nous structurons les données pour faciliter le suivi, l’analyse et la production de rapports utiles.", chain: ["Données", "Structure", "Rapports"] },
+      "4": { title: "Produits numériques", text: "Nous créons des logiciels, portails, outils internes et expériences numériques adaptés à chaque contexte.", chain: ["Logiciels", "Portails", "Outils internes"] }
+    },
+    en: {
+      "1": { title: "Systems design", text: "We design tools shaped around the roles, workflows and real decisions of an organization.", chain: ["Roles", "Workflows", "Decisions"] },
+      "2": { title: "Automation", text: "We reduce repetitive tasks and organize operations to limit errors and wasted time.", chain: ["Repeated task", "Clear rule", "Fewer errors"] },
+      "3": { title: "Data & reports", text: "We structure data to make tracking, analysis and useful reporting easier.", chain: ["Data", "Structure", "Reports"] },
+      "4": { title: "Digital products", text: "We build software, portals, internal tools and digital experiences suited to each context.", chain: ["Software", "Portals", "Internal tools"] }
+    }
+  };
+  function refreshSolutionDetail() {
+    var copy = SOLUTION_COPY[lang][activeSolution];
+    var title = document.getElementById("solution-detail-title");
+    var text = document.getElementById("solution-detail-text");
+    var number = document.getElementById("solution-detail-number");
+    var chain = document.getElementById("solution-detail-chain");
+    if (!copy || !title || !text || !number || !chain) return;
+    title.textContent = copy.title; text.textContent = copy.text; number.textContent = "0" + activeSolution;
+    chain.innerHTML = copy.chain.map(function (item, index) { return '<span>' + item + '</span>' + (index < copy.chain.length - 1 ? '<i>→</i>' : ''); }).join('');
+    $all(".solution-node").forEach(function (node) { node.classList.toggle("is-active", node.getAttribute("data-solution") === activeSolution); });
+  }
+  $all(".solution-node").forEach(function (node) {
+    node.addEventListener("click", function () { activeSolution = node.getAttribute("data-solution"); refreshSolutionDetail(); });
+  });
+  refreshSolutionDetail();
+
+  /* ---------- Formulaire : ouverture du client e-mail (aucun envoi serveur) ---------- */
+  var form = document.getElementById("contact-form");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = form.elements.name, org = form.elements.org, mail = form.elements.email, msg = form.elements.message, ok = true;
+      [name, mail, msg].forEach(function (f) {
+        var valid = f.value.trim() !== "" && (f !== mail || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
+        f.setAttribute("aria-invalid", valid ? "false" : "true");
+        if (!valid) ok = false;
+      });
+      var err = document.getElementById("form-error");
+      err.hidden = ok;
+      if (!ok) { var first = form.querySelector('[aria-invalid="true"]'); if (first) first.focus(); return; }
+      var t = MAIL[lang];
+      var body = t.hello + "\n\n" + msg.value.trim() + "\n\n—\n" +
+        t.name + " : " + name.value.trim() + "\n" +
+        (org.value.trim() ? t.org + " : " + org.value.trim() + "\n" : "") +
+        t.email + " : " + mail.value.trim();
+      window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(t.subject) + "&body=" + encodeURIComponent(body);
+    });
+  }
+
+  var y = document.getElementById("year");
+  if (y) y.textContent = String(new Date().getFullYear());
+
+  /* ---------- Langue initiale : ?lang=en, choix mémorisé, sinon français ---------- */
+  var initial = "fr";
+  try {
+    var q = new URLSearchParams(window.location.search).get("lang");
+    var saved = localStorage.getItem(STORAGE_KEY);
+    if (q === "en" || q === "fr") initial = q;
+    else if (saved === "en" || saved === "fr") initial = saved;
+  } catch (e) { /* ignore */ }
+  applyLang(initial, false);
+  if (location.hash) ensureVisible(location.hash.slice(1));
+
+  /* ---------- Fondateur comme vue dédiée ---------- */
+  function syncFounderView() {
+    var founderOnly = location.hash.slice(1) === "fondateur";
+    document.body.classList.toggle("founder-only", founderOnly);
+    if (founderOnly) {
+      window.requestAnimationFrame(function () { window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" }); });
+    }
+  }
+  syncFounderView();
+  window.addEventListener("hashchange", syncFounderView);
+})();
+</script>
 </body>
 </html>
+

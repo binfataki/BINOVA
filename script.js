@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var EMAIL = "conctactbinova@gmail.com"; // adresse officielle, à conserver telle quelle
+  var EMAIL = "binovasystems@gmail.com"; // adresse officielle, à conserver telle quelle
   var WA_NUMBER = "243977849144";
   var STORAGE_KEY = "binova-lang";
 
@@ -61,7 +61,7 @@
     elimu_1: "Local software and local database",
     elimu_2: "Excel import and export",
     elimu_3: "Backups",
-    elimu_4: "Structured exchanges with Google Sheets for published data",
+    elimu_4: "Structured data for operational follow-up",
     elimu_5: "Complementary portals when needed",
     btn_open_elimu: "Open ELIMU",
     status_pe: "Project available online",
@@ -307,3 +307,47 @@
   } catch (e) { /* ignore */ }
   applyLang(initial, false);
 })();
+
+/* ---------- Sections dépliables : le visiteur choisit le niveau de détail ---------- */
+(function () {
+  var configs = {
+    solutions: { body: [".caps"], label: "Découvrir les solutions" },
+    realisations: { body: [".group-title", ".public-grid", ".private-grid"], label: "Voir les réalisations" },
+    approche: { body: [".steps", ".audience-block"], label: "Découvrir notre approche" },
+    fondateur: { body: [".founder"], label: "Découvrir le fondateur" }
+  };
+
+  Object.keys(configs).forEach(function (id) {
+    var section = document.querySelector('[data-collapsible-section="' + id + '"]');
+    if (!section) return;
+    var config = configs[id];
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "section-toggle";
+    button.setAttribute("aria-expanded", "false");
+    button.innerHTML = '<span>' + config.label + '</span><b aria-hidden="true">+</b>';
+    var anchor = section.querySelector(".section-head");
+    if (id === "fondateur") {
+      var founder = section.querySelector(".founder");
+      var preview = document.createElement("div");
+      preview.className = "founder-preview";
+      preview.innerHTML = '<p class="eyebrow">FONDATEUR</p><h2>Shadrack TAWAMO <span class="nobr">BIN-FATAKI</span></h2><p>Découvrir la vision derrière BINOVA SYSTEMS.</p>';
+      preview.appendChild(button);
+      section.insertBefore(preview, founder);
+    } else if (anchor) anchor.appendChild(button);
+    config.body.forEach(function (selector) {
+      section.querySelectorAll(selector).forEach(function (element) {
+        element.classList.add("collapsible-body");
+      });
+    });
+    section.classList.add("is-collapsed");
+    button.addEventListener("click", function () {
+      var open = section.classList.toggle("is-open");
+      section.classList.toggle("is-collapsed", !open);
+      button.setAttribute("aria-expanded", String(open));
+      button.querySelector("b").textContent = open ? "−" : "+";
+    });
+  });
+})();
+
+
