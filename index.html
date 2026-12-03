@@ -30,7 +30,7 @@
 @font-face{font-family:"Bricolage Grotesque";src:url("assets/fonts/bricolage.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
 @font-face{font-family:"Manrope";src:url("assets/fonts/manrope.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
 
-:root{
+:root{color-scheme:light!important;
   --petrol:#172B35; --deep:#0D1B23; --graphite:#26343D; --steel:#26475A;
   --gold:#DDA34C; --gold-2:#F0C57E; --gold-ink:#8A5A14;
   --soft:#F3F5F6; --soft-2:#E9EEF0; --white:#fff;
@@ -44,8 +44,8 @@
   --hh:76px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 12px);-webkit-text-size-adjust:100%}
-body{margin:0;font:400 1rem/1.65 var(--fb);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{color-scheme:light!important;scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 12px);-webkit-text-size-adjust:100%}
+body{color-scheme:light!important;margin:0;font:400 1rem/1.65 var(--fb);color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img,svg{max-width:100%}
 img{height:auto}
 h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}
