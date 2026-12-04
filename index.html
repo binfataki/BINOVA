@@ -366,6 +366,11 @@ body.founder-only main>section:not(#fondateur){display:none}
 body.founder-only #fondateur{display:block;min-height:calc(100vh - 92px);padding-top:clamp(48px,8vw,110px)}
 body.founder-only .to-top{display:none}
 .founder-home-link{margin-left:10px}
+.founder-float{position:fixed;right:22px;bottom:24px;z-index:55;display:inline-flex;align-items:center;gap:8px;padding:11px 15px;border:1px solid rgba(221,163,76,.7);border-radius:999px;background:rgba(255,255,255,.94);color:var(--petrol);box-shadow:0 10px 26px rgba(13,27,35,.18);font-size:.82rem;font-weight:800;text-decoration:none;backdrop-filter:blur(10px);transition:transform .2s,background .2s,box-shadow .2s}
+.founder-float::before{content:"✦";color:var(--gold-ink);font-size:1rem}
+.founder-float:hover{transform:translateY(-3px);background:var(--gold);box-shadow:0 14px 30px rgba(13,27,35,.24)}
+body.founder-only .founder-float{display:none}
+@media(max-width:640px){.founder-float{right:76px;bottom:18px;padding:10px 13px;font-size:.76rem}}
 .js-ready #realisations .project{position:relative;cursor:default}
 .js-ready #realisations .project .detail-body{display:none}
 .js-ready #realisations .project .project-visual{display:none}
@@ -478,6 +483,8 @@ body.founder-only .to-top{display:none}
   </div>
   <span class="progress" aria-hidden="true"></span>
 </header>
+
+<a class="founder-float" href="#fondateur" data-i18n="nav_founder" aria-label="Découvrir le fondateur">Fondateur</a>
 
 <main id="contenu">
 
